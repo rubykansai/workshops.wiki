@@ -17,14 +17,13 @@ Cc: babie.tanaka`_AT_`gmail.com (`_AT_`は @ に変換してください)
 
 メーリングリストの使い方は [http://quickml.com/usage.html][3]  をご覧ください。
 
-<!--
-# イベントカレンダー #
 
-{{attach_anchor(ruby_kansai.ics)}}
--->
+## イベントカレンダー ##
+[ics形式ファイル][4]  
+ファイルとして取得する場合は、「リンク先を別名で保存」等で取得してください。
 
 ## 勉強会・関西Ruby会議情報
-[こちらのページへどうぞ][4]
+[こちらのページへどうぞ][5]
 
 <!-- 
 # 事務局スタッフ #
@@ -50,8 +49,8 @@ Cc: babie.tanaka`_AT_`gmail.com (`_AT_`は @ に変換してください)
  - Aki
 -->
 
-  [4]: https://github.com/rubykansai/workshops/wiki/Ruby%E5%8B%89%E5%BC%B7%E4%BC%9A@%E9%96%A2%E8%A5%BF
+  [5]: Ruby勉強会@関西
+  [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
   [2]: http://www.fdiary.net/ml/learn-ruby-in-kansai/
   [1]: http://wiki.fdiary.net/rails/?RailsMeetingKansai
-
