@@ -7,7 +7,6 @@
 
 ## 次回 (関西Ruby会議04) 予告 ##
 
-
  - 2011年11月11日 (金) 14:00〜18:00
  - 2011年11月12日 (土) 11:00～18:00
  - 大阪南港ATC ITM棟 10F デザインギャラリー・デザインショーケース
@@ -15,8 +14,10 @@
 →詳細は[関西Ruby会議04][65] で
 
 ## 過去のイベント ##
-<!--
  - [第51回 Ruby/Rails勉強会@関西][64]  (2011/09/10)
+
+<!--
+
  - [第50回 Ruby/Rails勉強会@関西][63]  (2011/08/06)
  - [第49回 Ruby/Rails勉強会@関西][62]  (2011/03/12)
  - [第48回 Ruby/Rails勉強会@関西][61]  (2011/01/08)
@@ -97,9 +98,11 @@
  
 - [KansaiWorkshopUstream][3] 
 
-<!--
+
   [65]: http://regional.rubykaigi.org/kansai04
-  [64]: [[KansaiWorkshop51]]
+  [64]: KansaiWorkshop51
+
+<!--
   [63]: [[KansaiWorkshop50]]
   [62]: [[KansaiWorkshop49]]
   [61]: [[KansaiWorkshop48]]
@@ -113,6 +116,7 @@
   [53]: [[KansaiWorkshop41]]
   [52]: [[KansaiWorkshop40]]
 -->
+
 <!--
   [51]: KansaiWorkshop39
   [50]: http://regional.rubykaigi.org/kansai02
