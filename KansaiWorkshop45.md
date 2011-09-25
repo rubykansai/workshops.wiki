@@ -24,7 +24,7 @@
         - 30分
     - 発表資料 
 
-- デバッガでデバッグしない by よしだあつし
+- **デバッガでデバッグしない by よしだあつし**
     - 概要 
         - デバッガをデバッグ用途ではなくコードリーディングのツールとして使用した経験談をお知らせします。
     - 希望 
@@ -33,7 +33,7 @@
         - [open_google.rb][6]
         - [active_record_read.rb][7]
 
-- NoSQL をRubyで実践するための n個 の方法 by 西村友裕（@Sixeight)
+- **NoSQL をRubyで実践するための n個 の方法 by 西村友裕（@Sixeight)**
     - 概要 
         - 最近流行の NoSQL(Not only SQL) を MongoDB を AR, DM のように扱えるライブラリ MongoMapper を使って実践します。
     - 時間 
