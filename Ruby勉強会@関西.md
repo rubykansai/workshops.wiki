@@ -15,13 +15,13 @@
 
 ## 過去のイベント ##
  - [第51回 Ruby/Rails勉強会@関西][64]  (2011/09/10)
-
-<!--
-
  - [第50回 Ruby/Rails勉強会@関西][63]  (2011/08/06)
  - [第49回 Ruby/Rails勉強会@関西][62]  (2011/03/12)
  - [第48回 Ruby/Rails勉強会@関西][61]  (2011/01/08)
  - [第47回 Ruby/Rails勉強会@関西][60]  (2010/12/04)
+
+
+<!--
  - [関西Ruby会議03][59]  (2010/11/05-06)
  - [第46回 Ruby/Rails勉強会@関西][58]  (2010/10/09) 
  - [第45回 Ruby/Rails勉強会@関西][57]  (2010/07/24) 
@@ -81,16 +81,12 @@
 
 <!--
 ## アイデア ##
-
 やりたい/やってもらいたいネタをストックしておきましょう。
-
-
- - [KansaiWorkshopIdea][6] 
+- [KansaiWorkshopIdea][6] 
 
 -->
 
 ## その他 ##
-
 <!--
  - [KansaiWorkshopRequestPresenter][5] 
  - [KansaiWorkshopRequestParticipant][4] 
@@ -99,14 +95,17 @@
 - [KansaiWorkshopUstream][3] 
 
 
+<!--     ここからリンク    -->
+
   [65]: http://regional.rubykaigi.org/kansai04
   [64]: KansaiWorkshop51
+  [63]: KansaiWorkshop50
+  [62]: KansaiWorkshop49
+  [61]: KansaiWorkshop48
+  [60]: KansaiWorkshop47
 
 <!--
-  [63]: [[KansaiWorkshop50]]
-  [62]: [[KansaiWorkshop49]]
-  [61]: [[KansaiWorkshop48]]
-  [60]: [[KansaiWorkshop47]]
+
   [59]: http://regional.rubykaigi.org/kansai03
   [58]: [[KansaiWorkshop46]]
   [57]: [[KansaiWorkshop45]]
