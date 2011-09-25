@@ -19,9 +19,6 @@
  - [第49回 Ruby/Rails勉強会@関西][62]  (2011/03/12)
  - [第48回 Ruby/Rails勉強会@関西][61]  (2011/01/08)
  - [第47回 Ruby/Rails勉強会@関西][60]  (2010/12/04)
-
-
-<!--
  - [関西Ruby会議03][59]  (2010/11/05-06)
  - [第46回 Ruby/Rails勉強会@関西][58]  (2010/10/09) 
  - [第45回 Ruby/Rails勉強会@関西][57]  (2010/07/24) 
@@ -30,7 +27,7 @@
  - [第42回 Ruby/Rails勉強会@関西][54]  (2010/04/24) 
  - [第41回 Ruby/Rails勉強会@関西][53]  (2010/03/20) 
  - [第40回 Ruby/Rails勉強会@関西][52]  (2010/01/30) 
--->
+
 <!--
  - [KansaiWorkshop39][17]  (2009/12/05)
  - [関西Ruby会議02@関西-KOF2009][18]  (2009/11/06)
@@ -103,18 +100,14 @@
   [62]: KansaiWorkshop49
   [61]: KansaiWorkshop48
   [60]: KansaiWorkshop47
-
-<!--
-
   [59]: http://regional.rubykaigi.org/kansai03
-  [58]: [[KansaiWorkshop46]]
-  [57]: [[KansaiWorkshop45]]
-  [56]: [[KansaiWorkshop44]]
-  [55]: [[KansaiWorkshop43]]
-  [54]: [[KansaiWorkshop42]]
-  [53]: [[KansaiWorkshop41]]
-  [52]: [[KansaiWorkshop40]]
--->
+  [58]: KansaiWorkshop46
+  [57]: KansaiWorkshop45
+  [56]: KansaiWorkshop44
+  [55]: KansaiWorkshop43
+  [54]: KansaiWorkshop42
+  [53]: KansaiWorkshop41
+  [52]: KansaiWorkshop40
 
 <!--
   [51]: KansaiWorkshop39
