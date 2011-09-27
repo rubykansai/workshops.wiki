@@ -1,6 +1,6 @@
 ## 「Ruby 関西」とは？ #
 
-[[Ruby勉強会@関西]] や [Rails 勉強会＠関西][1] など、関西での Ruby に関する
+[Ruby勉強会@関西][0] や [Rails 勉強会＠関西][1] など、関西での Ruby に関する
 イベントの主体となるコミュニティです。
 
 ## メーリングリスト #
@@ -54,3 +54,4 @@ Cc: babie.tanaka`_AT_`gmail.com (`_AT_`は @ に変換してください)
   [3]: http://quickml.com/usage.html
   [2]: http://www.fdiary.net/ml/learn-ruby-in-kansai/
   [1]: http://wiki.fdiary.net/rails/?RailsMeetingKansai
+  [0]: KansaiWorkshop
