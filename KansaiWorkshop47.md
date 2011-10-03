@@ -102,7 +102,7 @@ Rubyist SNS への参加や Ruby 関西コミュニティへの参加だけで�
  - http://q.okkez.net/subjects/40
 
 <!--     ここからリンク    -->
-  [12]: http://jp.rubyist.net/?KansaiWorkshopUstream
+  [12]: KansaiWorkshopUstream
   [11]: http://jp.rubyist.net/sns/?m=pc&amp;a=page_c_event_detail&amp;target_c_commu_topic_id=275
   [10]: http://jp.rubyist.net/sns/?m=pc&amp;a=page_c_event_detail&amp;target_c_commu_topic_id=274
   [9]: http://jp.rubyist.net/sns/?m=pc&amp;a=page_c_home&amp;target_c_commu_id=1
