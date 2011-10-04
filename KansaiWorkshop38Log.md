@@ -1,3 +1,4 @@
+# 第38回 Ruby/Rails勉強会@関西 ログ
 *   2009-10-31 03:59:54 : ujihisa@会場 : hi
 *   2009-10-31 04:00:48 : ujihisa@会場 : ust http://www.ustream.tv/channel/ruby%e9%96%a2%e8%a5%bf
 *   2009-10-31 04:02:34 : hitode909@会場 : hi
