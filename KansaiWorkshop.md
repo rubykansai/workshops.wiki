@@ -36,9 +36,9 @@
  - [第40回 Ruby/Rails勉強会@関西][52]  (2010/01/30) 
  - [第39回 Ruby/Rails勉強会@関西][51]  (2009/12/05)
  - [関西Ruby会議02@関西-KOF2009][50]  (2009/11/06)
+ - [KansaiWorkshop38][49]  (2009/10/31)
 
 <!--
- - [KansaiWorkshop38][49]  (2009/10/31)
  - [KansaiWorkshop37][48]  (2009/09/19)
  - [KansaiWorkshop36][47]  (2009/08/22)
  - [KansaiWorkshop35][46]  (2009/07/25)
@@ -111,8 +111,9 @@
   [52]: KansaiWorkshop40
   [51]: KansaiWorkshop39
   [50]: http://regional.rubykaigi.org/kansai02
-<!--
   [49]: KansaiWorkshop38
+
+<!--
   [48]: KansaiWorkshop37
   [47]: KansaiWorkshop36
   [46]: KansaiWorkshop35
