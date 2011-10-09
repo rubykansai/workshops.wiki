@@ -41,12 +41,10 @@
 *   2009-09-19 04:05:29 : manjilab : nick 研究所大佐
 *   2009-09-19 04:08:28 : kazuhiko@Lille : パスワード中継中。。。
 *   2009-09-19 04:10:18 : ujihisa@vancouver :
-     
 1.  WebアプリのDBスキーマレス化がRubyにぴったりな件 by 松本一輝さん
 2.  PureRubyでロボット制御 by にしたかおさん
 3.  Rubyではじめるハードウェア制御のアレコレ その弐 by keisukenさん
 4.  Ruby 初級者向けレッスン第 31 回 by okkezさん
-
 *   2009-09-19 04:11:46 : Sixeight : hi
 *   2009-09-19 04:11:51 : Sixeight : こんにちは
 *   2009-09-19 04:11:59 : Sixeight : Ustの方音声大丈夫ですか？
