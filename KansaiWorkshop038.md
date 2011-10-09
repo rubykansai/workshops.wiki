@@ -48,7 +48,7 @@
         - http://gist.github.com/224851 [第30回 Ruby/Rails勉強会@関西][9]
 
 ## ログ ##
-- [[KansaiWorkshop38Log]]
+- [[KansaiWorkshop038Log]]
 
 ## トラックバック ##
 - 自分で書いてくれると助かります。
