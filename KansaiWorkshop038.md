@@ -59,7 +59,7 @@
 
 
 <!--     ここからリンク     -->
-  [9]: KansaiWorkshop30
+  [9]: KansaiWorkshop030
   [8]: https://github.com/rubykansai/workshops/raw/master/workshop/038/slide.pdf
   [7]: https://github.com/rubykansai/workshops/raw/master/workshop/038/print.pdf
   [6]: https://github.com/rubykansai/workshops/blob/master/workshop/038/CustomerApp.rb
