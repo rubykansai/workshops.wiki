@@ -40,7 +40,8 @@
  - [第37回 Ruby/Rails勉強会@関西][48]  (2009/09/19)
  - [第36回 Ruby/Rails勉強会@関西][47]  (2009/08/22)
  - [第35回 Ruby/Rails勉強会@関西][46]  (2009/07/25)
-<!--
+
+<!--  
  - [KansaiWorkshop34][45]  (2009/06/20)
  - [KansaiWorkshop33][44]  (2009/04/25)
  - [KansaiWorkshop32][43]  (2009/01/31)
@@ -80,6 +81,7 @@
  - [KansaiWorkshop2][9]  (2005/03/05)
  - [KansaiWorkshop1][8]  (2005/01/22)
  - [KansaiWorkshop0][7]  (2004/11/27)
+
 -->
 
 <!--
@@ -153,8 +155,6 @@
   [9]: KansaiWorkshop002
   [8]: KansaiWorkshop001
   [7]: KansaiWorkshop000
--->
-
   [6]: KansaiWorkshopIdea
   [5]: KansaiWorkshopRequestPresenter
   [4]: KansaiWorkshopRequestParticipant
