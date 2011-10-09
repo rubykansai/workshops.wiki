@@ -40,11 +40,11 @@
             3. 4.2項の見た目を修正
             4. 5章に新しく、fiber拡張ライブラリの簡潔な説明を追加)
 
-         - 当日発表したスライドも公開いたしました。要Ruby1.9.1、Ruby/SDL2.0、Miyako2.0です。
-             - http://www.twin.ne.jp/~cyross/Miyako/mps2_for_ruby_kansai32.zip ※残念ながらリンク切れ
-             - http://www.twin.ne.jp/~cyross/Miyako/mps2_for_ruby_kansai32.tar.gz ※残念ながらリンク切れ
-         - 私家版ですが、Ruby1.9.1で動くRuby/SDL2.0とMiyako2.0を以下のgithubからダウンロードできます(「download」ボタンを押して下さい)。
-             - http://github.com/cyross/miyako2_with_ruby_sdl_win32_binary/
+        - 当日発表したスライドも公開いたしました。要Ruby1.9.1、Ruby/SDL2.0、Miyako2.0です。
+            - http://www.twin.ne.jp/~cyross/Miyako/mps2_for_ruby_kansai32.zip ※残念ながらリンク切れ
+            - http://www.twin.ne.jp/~cyross/Miyako/mps2_for_ruby_kansai32.tar.gz ※残念ながらリンク切れ
+        - 私家版ですが、Ruby1.9.1で動くRuby/SDL2.0とMiyako2.0を以下のgithubからダウンロードできます(「download」ボタンを押して下さい)。
+            - http://github.com/cyross/miyako2_with_ruby_sdl_win32_binary/
 
 - **XMPPでMicrobloggingを - xmpp4r+ramaze+sequel webアプリ by ストヤンさん**
     - 概要
