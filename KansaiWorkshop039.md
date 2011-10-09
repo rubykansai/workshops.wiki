@@ -75,7 +75,7 @@
  - [[KansaiWorkshopUstream]]
 
 ## ログ ##
- - [[KansaiWorkshop39Log]]
+ - [[KansaiWorkshop039Log]]
 
 ## トラックバック ##
 
