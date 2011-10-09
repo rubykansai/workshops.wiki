@@ -47,7 +47,7 @@
         - [print.pdf][9]
 
 ## ログ ##
-- [[KansaiWorkshop35Log]] 
+- [[KansaiWorkshop035Log]] 
 
 ## アンケート ##
 
