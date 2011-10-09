@@ -1,3 +1,5 @@
+# 第34回 Ruby/Rails勉強会@関西 ログ
+
 *   11:40:52  Sixeight: http://ruby-kansai.speeqe.com/
 *   13:07:36  agilekawabata: 始まり始まり。
 *   13:08:08  johnson28182: login
