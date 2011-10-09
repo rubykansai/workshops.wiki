@@ -37,11 +37,10 @@
  - [第39回 Ruby/Rails勉強会@関西][51]  (2009/12/05)
  - [関西Ruby会議02@関西-KOF2009][50]  (2009/11/06)
  - [第38回 Ruby/Rails勉強会@関西][49]  (2009/10/31)
-
+ - [第37回 Ruby/Rails勉強会@関西][48]  (2009/09/19)
+ - [第36回 Ruby/Rails勉強会@関西][47]  (2009/08/22)
+ - [第35回 Ruby/Rails勉強会@関西][46]  (2009/07/25)
 <!--
- - [KansaiWorkshop37][48]  (2009/09/19)
- - [KansaiWorkshop36][47]  (2009/08/22)
- - [KansaiWorkshop35][46]  (2009/07/25)
  - [KansaiWorkshop34][45]  (2009/06/20)
  - [KansaiWorkshop33][44]  (2009/04/25)
  - [KansaiWorkshop32][43]  (2009/01/31)
@@ -96,66 +95,64 @@
 <!--     ここからリンク    -->
 
   [65]: http://regional.rubykaigi.org/kansai04
-  [64]: KansaiWorkshop51
-  [63]: KansaiWorkshop50
-  [62]: KansaiWorkshop49
-  [61]: KansaiWorkshop48
-  [60]: KansaiWorkshop47
+  [64]: KansaiWorkshop051
+  [63]: KansaiWorkshop050
+  [62]: KansaiWorkshop049
+  [61]: KansaiWorkshop048
+  [60]: KansaiWorkshop047
   [59]: http://regional.rubykaigi.org/kansai03
-  [58]: KansaiWorkshop46
-  [57]: KansaiWorkshop45
-  [56]: KansaiWorkshop44
-  [55]: KansaiWorkshop43
-  [54]: KansaiWorkshop42
-  [53]: KansaiWorkshop41
-  [52]: KansaiWorkshop40
-  [51]: KansaiWorkshop39
+  [58]: KansaiWorkshop046
+  [57]: KansaiWorkshop045
+  [56]: KansaiWorkshop044
+  [55]: KansaiWorkshop043
+  [54]: KansaiWorkshop042
+  [53]: KansaiWorkshop041
+  [52]: KansaiWorkshop040
+  [51]: KansaiWorkshop039
   [50]: http://regional.rubykaigi.org/kansai02
-  [49]: KansaiWorkshop38
-
-<!--
-  [48]: KansaiWorkshop37
-  [47]: KansaiWorkshop36
-  [46]: KansaiWorkshop35
-  [45]: KansaiWorkshop34
-  [44]: KansaiWorkshop33
-  [43]: KansaiWorkshop32
-  [42]: KansaiWorkshop31
+  [49]: KansaiWorkshop038
+  [48]: KansaiWorkshop037
+  [47]: KansaiWorkshop036
+  [46]: KansaiWorkshop035
+  [45]: KansaiWorkshop034
+  [44]: KansaiWorkshop033
+  [43]: KansaiWorkshop032
+  [42]: KansaiWorkshop031
   [41]: KansaiWorkshopKOF2008
-  [40]: KansaiWorkshop30
-  [39]: KansaiWorkshop29
-  [38]: KansaiWorkshop28
-  [37]: KansaiWorkshop27
-  [36]: KansaiWorkshop26
-  [35]: KansaiWorkshop25
-  [34]: KansaiWorkshop24
-  [33]: KansaiWorkshop23
-  [32]: KansaiWorkshop22
-  [31]: KansaiWorkshop21
+  [40]: KansaiWorkshop030
+  [39]: KansaiWorkshop029
+  [38]: KansaiWorkshop028
+  [37]: KansaiWorkshop027
+  [36]: KansaiWorkshop026
+  [35]: KansaiWorkshop025
+  [34]: KansaiWorkshop024
+  [33]: KansaiWorkshop023
+  [32]: KansaiWorkshop022
+  [31]: KansaiWorkshop021
   [30]: KansaiWorkshopKOF2007
-  [29]: KansaiWorkshop20
-  [28]: KansaiWorkshop19
-  [27]: KansaiWorkshop18
+  [29]: KansaiWorkshop020
+  [28]: KansaiWorkshop019
+  [27]: KansaiWorkshop018
   [26]: KansaiWorkshopOSC2007Kyoto
-  [25]: KansaiWorkshop17
-  [24]: KansaiWorkshop16
-  [23]: KansaiWorkshop15
-  [22]: KansaiWorkshop14
-  [21]: KansaiWorkshop13
-  [20]: KansaiWorkshop12
-  [19]: KansaiWorkshop11
-  [18]: KansaiWorkshop10
-  [17]: KansaiWorkshop9
-  [16]: KansaiWorkshop8
-  [15]: KansaiWorkshop7
+  [25]: KansaiWorkshop017
+  [24]: KansaiWorkshop016
+  [23]: KansaiWorkshop015
+  [22]: KansaiWorkshop014
+  [21]: KansaiWorkshop013
+  [20]: KansaiWorkshop012
+  [19]: KansaiWorkshop011
+  [18]: KansaiWorkshop010
+  [17]: KansaiWorkshop009
+  [16]: KansaiWorkshop008
+  [15]: KansaiWorkshop007
   [14]: KansaiWorkshopKOF2005
-  [13]: KansaiWorkshop6
-  [12]: KansaiWorkshop5
-  [11]: KansaiWorkshop4
-  [10]: KansaiWorkshop3
-  [9]: KansaiWorkshop2
-  [8]: KansaiWorkshop1
-  [7]: KansaiWorkshop0
+  [13]: KansaiWorkshop006
+  [12]: KansaiWorkshop005
+  [11]: KansaiWorkshop004
+  [10]: KansaiWorkshop003
+  [9]: KansaiWorkshop002
+  [8]: KansaiWorkshop001
+  [7]: KansaiWorkshop000
 -->
 
   [6]: KansaiWorkshopIdea
