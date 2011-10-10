@@ -84,7 +84,7 @@
 
 <!--   ここからリンク    -->
   [7]: http://r.gnavi.co.jp/k531119/
-  [6]: https://github.com/rubykansai/workshops/blob/master/workshop/036/geometry.lzh
+  [6]: https://github.com/rubykansai/workshops/raw/master/workshop/036/geometry.lzh
   [5]: http://maps.google.com/maps?f=q&amp;hl=ja&amp;geocode=&amp;q=%E7%A5%9E%E6%88%B8%E5%A4%A7%E5%AD%A6&amp;sll=34.161818,133.549805&amp;sspn=18.212167,29.882812&amp;ie=UTF8&amp;ll=34.727862,135.236772&amp;spn=0.001107,0.001824&amp;z=19
   [4]: http://www.kobe-u.ac.jp/info/access/rokko/honbu-kou.htm
   [3]: http://www.kobe-u.ac.jp/info/access/rokko/honbu-kou.htm
