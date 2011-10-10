@@ -66,7 +66,7 @@
 
 <!--     ここからリンク     -->
 
-  [9]: https://github.com/rubykansai/workshops/blob/master/workshop/035/print.pdf
+  [9]: https://github.com/rubykansai/workshops/raw/master/workshop/035/print.pdf
   [8]: http://kazuhiko.tdiary.net/tmp/Ruby_as_free_software.pdf
   [7]: http://www.kmc.gr.jp/~ohai/ruby-kansai-20090725.pdf
   [6]: HowtoRemoteTalk
