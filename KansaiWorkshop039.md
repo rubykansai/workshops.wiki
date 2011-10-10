@@ -90,9 +90,9 @@
   [10]: http://www.jajakarta.org/ant/ant-1.6.1/docs/ja/
   [9]: http://java.sun.com/javase/ja/6/download.html
   [8]: http://www.jruby.org/
-  [7]: https://github.com/rubykansai/workshops/blob/master/workshop/039/print.pdf
-  [6]: https://github.com/rubykansai/workshops/blob/master/workshop/039/RubyKansai39_raito.zip
-  [5]: https://github.com/rubykansai/workshops/blob/master/workshop/039/JRuby.pdf
+  [7]: https://github.com/rubykansai/workshops/raw/master/workshop/039/print.pdf
+  [6]: https://github.com/rubykansai/workshops/raw/master/workshop/039/RubyKansai39_raito.zip
+  [5]: https://github.com/rubykansai/workshops/raw/master/workshop/039/JRuby.pdf
   [4]: http://www.kyoto-wu.ac.jp/student/campus/map/index.html
   [3]: http://www.kyoto-wu.ac.jp/access/index.html
   [2]: http://www.kyoto-wu.ac.jp/
