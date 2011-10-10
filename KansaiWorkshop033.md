@@ -79,10 +79,10 @@ Rubyist SNS への参加や Ruby 関西コミュニティへの参加だけで�
   [10]: http://r.gnavi.co.jp/k025905/
   [9]: http://jp.rubyist.net/sns/
 
-  [8]: https://github.com/rubykansai/workshops/blob/master/workshop/033/answer.tar.gz
-  [7]: https://github.com/rubykansai/workshops/blob/master/workshop/033/answer.pdf
-  [6]: https://github.com/rubykansai/workshops/blob/master/workshop/033/slide.pdf
-  [5]: https://github.com/rubykansai/workshops/blob/master/workshop/033/print.pdf
+  [8]: https://github.com/rubykansai/workshops/raw/master/workshop/033/answer.tar.gz
+  [7]: https://github.com/rubykansai/workshops/raw/master/workshop/033/answer.pdf
+  [6]: https://github.com/rubykansai/workshops/raw/master/workshop/033/slide.pdf
+  [5]: https://github.com/rubykansai/workshops/raw/master/workshop/033/print.pdf
   [4]: http://www.kyoto-wu.ac.jp/student/campus/map/index.html
   [3]: http://www.kyoto-wu.ac.jp/access/index.html
   [2]: http://www.kyoto-wu.ac.jp/
