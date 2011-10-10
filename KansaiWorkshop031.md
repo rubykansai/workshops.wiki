@@ -53,8 +53,8 @@
 
 <!--     ここからリンク      -->
   [8]: http://www.lingr.com/room/ruby-kansai/archives/2008/12/06
-  [7]: https://github.com/rubykansai/workshops/blob/master/workshop/031/slide.pdf
-  [6]: https://github.com/rubykansai/workshops/blob/master/workshop/031/print.pdf
+  [7]: https://github.com/rubykansai/workshops/raw/master/workshop/031/slide.pdf
+  [6]: https://github.com/rubykansai/workshops/raw/master/workshop/031/print.pdf
   [5]: http://blog.mogya.com/2008/12/rails-4.html
   [4]: http://www.kyoto-wu.ac.jp/student/campus/map/index.html
   [3]: http://www.kyoto-wu.ac.jp/access/index.html
