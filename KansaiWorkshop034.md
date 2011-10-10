@@ -86,9 +86,9 @@
 
 
 <!--    ここからリンク   -->
-  [9]: https://github.com/rubykansai/workshops/blob/master/workshop/034/print.pdf
-  [8]: https://github.com/rubykansai/workshops/blob/master/workshop/034/execise.zip
-  [7]: https://github.com/rubykansai/workshops/blob/master/workshop/034/20090620ruby-processing.pdf
+  [9]: https://github.com/rubykansai/workshops/raw/master/workshop/034/print.pdf
+  [8]: https://github.com/rubykansai/workshops/raw/master/workshop/034/execise.zip
+  [7]: https://github.com/rubykansai/workshops/raw/master/workshop/034/20090620ruby-processing.pdf
   [6]: http://wiki.github.com/jashkenas/ruby-processing
   [5]: http://www.slideshare.net/zhesto/webhooks-glue-for-the-web-1618072
   [4]: http://www.kyoto-wu.ac.jp/student/campus/map/index.html
