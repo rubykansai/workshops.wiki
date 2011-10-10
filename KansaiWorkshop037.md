@@ -52,9 +52,9 @@
 
 
 <!--      ここからリンク     -->
-  [7]: https://github.com/rubykansai/workshops/blob/master/workshop/037/kansairubykaigi02.pdf
-  [6]: https://github.com/rubykansai/workshops/blob/master/workshop/037/print.pdf
-  [5]: https://github.com/rubykansai/workshops/blob/master/workshop/037/37thRubyWorkshopKansai.pdf
+  [7]: https://github.com/rubykansai/workshops/raw/master/workshop/037/kansairubykaigi02.pdf
+  [6]: https://github.com/rubykansai/workshops/raw/master/workshop/037/print.pdf
+  [5]: https://github.com/rubykansai/workshops/raw/master/workshop/037/37thRubyWorkshopKansai.pdf
   [4]: http://www.kyoto-wu.ac.jp/student/campus/map/index.html
   [3]: http://www.kyoto-wu.ac.jp/access/index.html
   [2]: http://www.kyoto-wu.ac.jp/
