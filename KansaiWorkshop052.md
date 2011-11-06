@@ -86,7 +86,7 @@ Rubyist SNS への参加や Ruby 関西コミュニティへの参加だけで�
   [6]: http://jp.rubyist.net/sns/
 
   [5]: http://www.kunenbo.co.jp/
-  [4]: http://goo.gl/BTQop
+  [4]: http://maps.google.com/maps?f=q&q=34.689953,135.52085+%28%E3%83%89%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%29&ie=UTF8&z=18
   [3]: http://www.dawncenter.or.jp/shisetsu/map.html
   [2]: http://www.dawncenter.or.jp/top/index.jsp
   [1]: https://github.com/rubykansai/workshops/wiki
