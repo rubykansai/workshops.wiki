@@ -24,7 +24,11 @@ Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)
 
 ## 勉強会・関西Ruby会議情報
 - _NEW_ **[第52回Ruby/Rails勉強会@関西が12/3に開催されます。](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop052)**
+
+<!--
 - _NEW_ **[関西Ruby會議04が11/11,12に開催されます。](http://regional.rubykaigi.org/kansai04)**
+-->
+
 
 [勉強会情報の詳細はこちらのページへどうぞ][0]
 
