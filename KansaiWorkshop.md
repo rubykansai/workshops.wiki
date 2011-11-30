@@ -1,4 +1,4 @@
-# Ruby勉強会@関西（運営：[Ruby関西][1]）
+# Ruby/Rails勉強会@関西（運営：[Ruby関西][1]）
 
 <!-- 
 {{video('rubykansai.ogg', 'Ruby勉強会＠関西の様子')}}
