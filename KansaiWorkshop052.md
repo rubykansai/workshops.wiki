@@ -91,10 +91,9 @@ Rubyist SNS への参加や Ruby 関西コミュニティへの参加だけで�
 <!--
 ## チャットと中継 ##
  - [Ruby勉強会@関西 Ustream.tv による中継とチャット][11] 
-
-## アンケート ##
- - http://q.okkez.net/subjects/45
 -->
+## アンケート ##
+ - http://q.okkez.net/subjects/46
 
 <!--    以下リンク   -->
   [11]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
