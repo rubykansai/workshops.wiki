@@ -17,9 +17,13 @@
 - 公式ハッシュタグ: **#rubykansai**
 
 
-## プログラム (発表順) ##
+## プログラム ##
 
-**発表順は調整中です**
+- **Heroku deployment for beginners by ストヤンさん**
+    - 概要
+        - 初心者のためのHerokuにデプロイ
+    - 時間
+        - 30分
 
 - **RubyistのためのjQuery入門 by サイロス誠さん**
     - 概要
@@ -27,17 +31,19 @@
     - 時間
         - 30分
 
-- **Ruby初級者向けレッスン 第41回 by ひがきさん**
-    - 概要
-        - Rubyの文字列について学びます。(仮) 
-    - 時間
-        - 90分
-
 - **minami.rb Railsハッカソン生中継 by よしだあつしさん**
     - 概要
         - 同日に大阪の日本橋で行っているminami.rb主催 Railsハッカソンを実況生中継します。
     - 時間
         - 20分
+
+- **Ruby初級者向けレッスン 第41回 by ひがきさん**
+    - 概要
+        - Rubyの文字列について学びます。(仮) 
+    - 時間
+        - 90分
+    - 発表資料
+        - http://www.higaki-it.jp/ruby/52/slide.pdf
 
 - **Heroku deployment for beginners by ストヤンさん**
     - 概要
