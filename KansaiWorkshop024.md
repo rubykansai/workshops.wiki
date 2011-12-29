@@ -45,7 +45,24 @@
         - [print.pdf][8], [slide.pdf][9], [answer.pdf][10], [answers.tar.bz2][11]
 
 ## 反応リンク集 ##
+- [第24回Ruby/Rails勉強会＠関西　初級者レッスン課題こたえ (サイログ。MiyakoとかRubyとかなんとか＋Miyako ACCESS MAP) ][12]
+- [第24回 Ruby/Rails勉強会＠関西に参加しています (趣味的にっき) ][13]
+- [宿題 その 1 (ひがきの日記) ][14]
+- [第 24 回 Ruby/Rails 勉強会 (winplusの日記) ][15]
+- [第24回 Ruby/Rails勉強会＠関西に参加 (ekurodaの日記)][16]
+- [Ruby/Rails勉強会@関西 #24 (チナミニ)][17]
+- [Ruby/Rails勉強会@関西 #24に行ってきたよ！ (はこべにっき#) ][18]
+- [【感想】第24回Ruby/Rails勉強会@関西 (プログラマの思索) ][19]
 
+<!--   ここからリンク  -->
+  [19]: http://forza.cocolog-nifty.com/blog/2008/03/24rubyrails_7e5b.html
+  [18]: http://d.hatena.ne.jp/hakobe932/20080315/1205598763
+  [17]: http://d.hatena.ne.jp/Sixeight/20080315/1205595331
+  [16]: http://d.hatena.ne.jp/e-kuroda/20080315/1205609242
+  [15]: http://d.hatena.ne.jp/winplus/20080316/1205646973
+  [14]: http://d.hatena.ne.jp/mas-higa/20080316
+  [13]: http://d.hatena.ne.jp/ha-tan/20080315/1205708652
+  [12]: http://d.hatena.ne.jp/cyross/20080319/1205934726
   [11]: https://github.com/rubykansai/workshops/raw/master/workshop/024/answers.tar.bz2
   [10]: https://github.com/rubykansai/workshops/raw/master/workshop/024/answer.pdf
   [9]: https://github.com/rubykansai/workshops/raw/master/workshop/024/slide.pdf
