@@ -1,4 +1,4 @@
-# 第28回 KansaiWorkshop （運営：[RubyKansai][1] ） #
+## 第28回 KansaiWorkshop （運営：[RubyKansai][1] ）
 
 - 日時: 2008 年 07 月 26 日 (土) 13:00～17:30
 - 場所: [京都女子大学][2] S109 教室
