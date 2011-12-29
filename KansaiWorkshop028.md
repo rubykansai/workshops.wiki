@@ -50,9 +50,12 @@
 - [第 28 回 Ruby/Rails 勉強会][10] 
 - [第28回Ruby/Rails勉強会＠関西 - サイログ。MiyakoとかRubyとかなんとか＋Miyako ACCESS MAP][11] 
 - [第28回 Ruby/Rails勉強会＠関西 に行ってきたよ - はこべにっき#][12] 
-
+- [第28回 Ruby/Rails勉強会＠関西 参加してきました (2008-06-29 (Sun) 10:51:53)][13]
+- [第 28 回 Ruby/Rails 勉強会 (ひがきの日記) (2009-07-28 (Mon) 23:11:17)][14]
 
 <!-- ここからリンク  -->
+  [14]: http://d.hatena.ne.jp/mas-higa/20080728/1217249833
+  [13]: http://ujihisa.nowa.jp/entry/c19f4f93bc
   [12]: http://d.hatena.ne.jp/hakobe932/20080726/1217081093
   [11]: http://d.hatena.ne.jp/cyross/20080727/1217124101
   [10]: http://typo.okkez.net/2008/07/27/KansaiWorkshop28
