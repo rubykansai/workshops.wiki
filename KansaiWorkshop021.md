@@ -52,7 +52,7 @@
   [10]: http://d.hatena.ne.jp/cyross/20071216/1197767390
   [9]: http://d.hatena.ne.jp/ha-tan/20071215/1197691024
   [8]: http://d.hatena.ne.jp/murase_syuka/20071217/1197902703
-  [7]: 
+  [7]: https://github.com/rubykansai/workshops/raw/master/workshop/021/workshop021log.md
   [6]: http://goo.gl/0mt2G
   [5]: https://github.com/rubykansai/workshops/raw/master/workshop/021/ruby_kansai_21.lzh
   [4]: http://goo.gl/v6jbC
