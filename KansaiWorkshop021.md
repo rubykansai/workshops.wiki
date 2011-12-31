@@ -1,4 +1,4 @@
-## 第23回 Ruby/Rails勉強会＠関西 (運営: [Ruby関西][1] )
+## 第21回 Ruby/Rails勉強会＠関西 (運営: [Ruby関西][1] )
 - 日時: 2007 年 12 月 15 日 (土) 13:00～17:00
 - 場所: [神戸大学][2]  
 - アクセス
@@ -59,4 +59,3 @@
   [3]: http://www.kobe-u.ac.jp/info/access/rokko/bun-ri-nou.htm#themap
   [2]: http://www.kobe-u.ac.jp/
   [1]: https://github.com/rubykansai/workshops/wiki
-
