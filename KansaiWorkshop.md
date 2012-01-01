@@ -68,11 +68,11 @@
  - [第12回 Ruby/Rails勉強会@関西][20]  (2006/10/07)
  - [第11回 Ruby/Rails勉強会@関西][19]  (2006/07/15)
  - [第10回 Ruby/Rails勉強会@関西][18]  (2006/05/13)
-
+ - [第9回 Ruby/Rails勉強会@関西][17]  (2006/03/11)
+ - [第8回 Ruby/Rails勉強会@関西][16]  (2006/01/28)
+ 
 <!-- 
- - [KansaiWorkshop9][17]  (2006/03/11)
- - [KansaiWorkshop8][16]  (2006/01/28)
- - [KansaiWorkshop7][15]  (2005/11/26)
+- [KansaiWorkshop7][15]  (2005/11/26)
  - [KansaiWorkshopKOF2005][14]  (2005/10/28)
  - [KansaiWorkshop6][13]  (2005/10/08)
  - [KansaiWorkshop5][12]  (2005/08/20)
