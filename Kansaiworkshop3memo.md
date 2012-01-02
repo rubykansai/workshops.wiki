@@ -1,4 +1,4 @@
-## [第4回 Ruby/Rails勉強会＠関西][1]
+## [第3回 Ruby/Rails勉強会＠関西][1]
 
 ## RubyOnRails勉強会のメモです
 
