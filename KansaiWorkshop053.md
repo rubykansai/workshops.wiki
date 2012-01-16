@@ -32,7 +32,7 @@
 
 **発表順は調整中です。随時内容は更新されます。**
 
-- **The way in which REST hypermedia constraint can be utilised to help build web-scale systems by Marc Burns さん**
+- **The way in which REST hypermedia constraint can be utilised to help build web-scale systems by Mark Burns さん**
     - 概要
         - RESTの制約が煩わしかったり、利用側からすると柔軟性に欠けるように思えるかもしれませんが、大規模Webシステムを構築する際はこの制約がシステムをスケールする際に役立つと考えています。このことについてお話します。
     - 時間
