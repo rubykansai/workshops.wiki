@@ -79,13 +79,12 @@
      - [とても分かりやすい説明があります。][10] 
      - 通称もあり。
 
-<!--
-## チャットと中継 ##
- - [Ruby勉強会@関西 Ustream.tv による中継とチャット][11] 
+# チャットと中継
+ - [Ruby勉強会@関西 Ustream.tv による中継とチャット][11]  ※今回は中継はありませんでした。
 
-## アンケート ##
- - http://q.okkez.net/subjects/46
--->
+# アンケート
+ - 回答ページ： http://q.okkez.net/answers/47
+ - 集計結果  : http://q.okkez.net/answers/summary/47
 
 <!--    以下リンク   -->
   [11]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
