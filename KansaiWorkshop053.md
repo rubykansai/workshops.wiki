@@ -33,10 +33,10 @@
         - RESTの制約が煩わしかったり、利用側からすると柔軟性に欠けるように思えるかもしれませんが、大規模Webシステムを構築する際はこの制約がシステムをスケールする際に役立つと考えています。このことについてお話します。
     - 時間
         - 30分
-    Slides: http://www.slideshare.net/_mark_burns/hateoas
-    Aphro gem: - https://github.com/markburns/aphro
-  　　このgemは簡単にハイーパーメディアAPIを簡単に使えるように作られました。まだとってもbetaです。
-    twitter: @_mark_burns
+    - Slides: http://www.slideshare.net/_mark_burns/hateoas
+    - Aphro gem: - https://github.com/markburns/aphro
+  　　  - このgemは簡単にハイーパーメディアAPIを簡単に使えるように作られました。まだとってもbetaです。
+    - twitter: @_mark_burns
 
 - **Padrinoについて by ストヤンさん**
     - 時間
