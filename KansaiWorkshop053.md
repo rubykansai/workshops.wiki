@@ -41,6 +41,7 @@
 - **Padrinoについて by ストヤンさん**
     - 時間
         - 30分
+    - http://www.slideshare.net/zhesto/padrino-the-godfather-of-sinatra
 
 - **MacRubyではじめる！Macアプリ開発入門 by 高尾宏治さん**
     - 概要
