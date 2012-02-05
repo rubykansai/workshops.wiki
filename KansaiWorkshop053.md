@@ -48,6 +48,7 @@
         - Macに特化したRuby処理系であるMacRubyを使ったMacアプリの開発方法を説明します。MacRubyを使えばプログラミング初心者の方でもMacアプリを簡単に作れちゃいますよ、マジで。
     - 時間
         - 60分
+    - http://www.slideshare.net/kouji/mac-rubymac
 
 - **Rails3.1入門 by アジャイルかわばたさん**
     - 概要
