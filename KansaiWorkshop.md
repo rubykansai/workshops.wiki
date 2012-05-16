@@ -13,13 +13,20 @@
 - [KansaiWorkshopUstream][3] 
 
 ## 次回予告 ##
+### 第54回Ruby/Rails勉強会@関西
+ - 2012年05月26日 (土) 13:00～17:00(予定)
+ - KRP 京都リサーチパーク ルーム2B  
+→詳細は[第54回Ruby/Rails勉強会@関西][67] で
+
+<!--
 - 今のところ未定...
+-->
 
 <!--
 ### 第53回Ruby/Rails勉強会@関西
  - 2012年01月28日 (土) 13:00～17:00(予定)
- - OIC 大阪コンピューター専門学校
-→詳細は[第53回Ruby/Rails勉強会@関西][67] で
+ - OIC 大阪コンピューター専門学校  
+→詳細は[第53回Ruby/Rails勉強会@関西][68] で
 -->
 
 ## 過去のイベント ##
@@ -93,6 +100,7 @@
 -->
 
 <!--     ここからリンク    -->
+  [68]: KansaiWorkshop054
   [67]: KansaiWorkshop053
   [66]: KansaiWorkshop052
   [65]: http://regional.rubykaigi.org/kansai04
