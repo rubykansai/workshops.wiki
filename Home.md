@@ -23,7 +23,7 @@ Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)
 ※ファイルとして取得する場合は、「リンク先を別名で保存」等で取得してください。
 
 ## 勉強会・関西Ruby会議情報
-- 次回勉強会の準備中...
+- _NEW_ **[第54回Ruby/Rails勉強会@関西][5]が5/26に開催されます。
 
 <!--
 - _NEW_ **[第53回Ruby/Rails勉強会@関西が1/28に開催されます。](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop053)**
@@ -57,6 +57,7 @@ Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)
  - Aki
 -->
 
+  [5]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop054
   [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
   [2]: http://www.fdiary.net/ml/learn-ruby-in-kansai/
