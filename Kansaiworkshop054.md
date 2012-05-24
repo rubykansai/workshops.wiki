@@ -73,8 +73,8 @@
  - 会場内の様子や発表内容をUSTREAMで配信する可能性がありますのであらかじめご了承ください。﻿
 
 # アンケート
- - 回答ページ： 作成中
- - 集計結果  : 作成中
+ - 回答ページ : http://q.okkez.net/answers/48
+ - 集計結果 : http://q.okkez.net/answers/summary/48
 
 <!--    以下リンク   -->
   [11]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
