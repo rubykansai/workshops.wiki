@@ -34,6 +34,7 @@
 
 - **初級者向けレッスン (Array & Hash) ﻿by @higakiさん**
 - **earthquake.gem || readline.so ﻿ by @no6vさん**
+    - http://www.slideshare.net/no6v/earthquakegem-or-readlineso
 - **0mq http://www.zeromq.org/ ( 時間があれば mongrel2 http://mongrel2.org/ についても)  by @zhさん**
 - **LT 少しだけ先取りRails4.0 by @kennyj_jpさん**
     - http://www.slideshare.net/kennyj1976/rails40-13085544
