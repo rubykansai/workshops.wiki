@@ -35,7 +35,7 @@
 - **初級者向けレッスン (Array & Hash) ﻿by @higakiさん**
 - **earthquake.gem || readline.so ﻿ by @no6vさん**
     - http://www.slideshare.net/no6v/earthquakegem-or-readlineso
-- **0mq http://www.zeromq.org/ ( 時間があれば mongrel2 http://mongrel2.org/ についても)  by @zhさん**
+- **[0mq][7] ( 時間があれば [mongrel2][8] についても)  by @zhさん**
 - **LT 少しだけ先取りRails4.0 by @kennyj_jpさん**
     - http://www.slideshare.net/kennyj1976/rails40-13085544
 - **LT by KRP 寺戸さん**
@@ -82,7 +82,8 @@
   [11]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
   [10]: http://rubykaigi.tdiary.net/20100815.html
 
-
+  [8]: http://mongrel2.org/
+  [7]: http://www.zeromq.org/
   [6]: http://r.tabelog.com/kyoto/A2602/A260203/26007996/
   [5]: http://g.co/maps/2dk7f
   [4]: http://www.krp.co.jp/access/index.html
