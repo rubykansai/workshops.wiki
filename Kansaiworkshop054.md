@@ -33,6 +33,7 @@
 **発表内容**
 
 - **初級者向けレッスン (Array & Hash) ﻿by @higakiさん**
+    - http://d.hatena.ne.jp/mas-higa/20120526/1338205090
 - **earthquake.gem || readline.so ﻿ by @no6vさん**
     - http://www.slideshare.net/no6v/earthquakegem-or-readlineso
 - **[0mq][7] ( 時間があれば [mongrel2][8] についても)  by @zhさん**
