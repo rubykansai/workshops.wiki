@@ -37,6 +37,7 @@
 - **earthquake.gem || readline.so ﻿ by @no6vさん**
     - http://www.slideshare.net/no6v/earthquakegem-or-readlineso
 - **[0mq][7] ( 時間があれば [mongrel2][8] についても)  by @zhさん**
+    - http://www.slideshare.net/zhesto/zeromq
 - **LT 少しだけ先取りRails4.0 by @kennyj_jpさん**
     - http://www.slideshare.net/kennyj1976/rails40-13085544
 - **LT by KRP 寺戸さん**
