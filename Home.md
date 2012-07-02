@@ -58,6 +58,8 @@ Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)
  - Aki
 -->
 
+
+  [6]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop055
   [5]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop054
   [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
