@@ -25,6 +25,7 @@
 
 **発表内容**
 ***未定***
+<!--
 - **初級者向けレッスン (Array & Hash) ﻿by @higakiさん**
     - http://d.hatena.ne.jp/mas-higa/20120526/1338205090
 - **earthquake.gem || readline.so ﻿ by @no6vさん**
@@ -34,7 +35,7 @@
 - **LT 少しだけ先取りRails4.0 by @kennyj_jpさん**
     - http://www.slideshare.net/kennyj1976/rails40-13085544
 - **LT by KRP 寺戸さん**
-
+-->
 ## 懇親会 ##
 
 - 日時
