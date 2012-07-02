@@ -8,7 +8,6 @@
     - 最寄り駅
         - JR東海道線 「尼崎」
 
-
 - 費用: 
     - 実費（会場費、講師の交通費、配布物の印刷代等）の人数割をご負担ください。
         - 参加者一律: ¥800- (予定)
@@ -18,8 +17,10 @@
 
 ## 参加方法 ##
 - **勉強会は↓こちらから登録をお願いします。**
+未開設
 
 - **懇親会は↓こちらから登録をお願いします。**
+未開設
 
 ## セッション ##
 
@@ -64,15 +65,16 @@
      - 通称もあり。
 
 ## チャットと中継 ##
- - [Ruby勉強会@関西 Ustream.tv による中継とチャット][11]  
+ - [Ruby勉強会@関西 Ustream.tv による中継とチャット][3]  
      Ustreamによる中継は調整中です。
  - 会場内の様子を撮影した写真/動画が運営スタッフや参加者により公開されることがあります。
  - 会場内の様子や発表内容をUSTREAMで配信する可能性がありますのであらかじめご了承ください。﻿
 
 ## アンケート ##
- - 回答ページ : http://q.okkez.net/answers/48
- - 集計結果 : http://q.okkez.net/answers/summary/48
+ - 回答ページ : http://q.okkez.net/answers/55
+ - 集計結果 : http://q.okkez.net/answers/summary/55
 
 <!--    以下リンク   -->
+  [3]: KansaiWorkshopUstream
   [2]: http://www.city.amagasaki.hyogo.jp/map/institution/05_009.html
   [1]: https://github.com/rubykansai/workshops/wiki
