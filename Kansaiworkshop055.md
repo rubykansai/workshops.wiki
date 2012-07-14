@@ -26,7 +26,7 @@
 ## セッション ##
 
 **発表内容**
-- **Numericクラスについて by cuzicさん
+- **Numericクラスについて by cuzicさん**
 - **Railsユーザが泣いて悔しがるERP5ならできること ﻿by かずひこさん**
 - **completion_proc について﻿ by @no6v**
 - **初級者向けレッスン﻿ by ひがきさん﻿**
@@ -65,11 +65,13 @@
      Ustreamによる中継は調整中です。
  - 会場内の様子を撮影した写真/動画が運営スタッフや参加者により公開されることがあります。
  - 会場内の様子や発表内容をUSTREAMで配信する可能性がありますのであらかじめご了承ください。﻿
+
 <!--
 ## アンケート ##
  - 回答ページ : http://q.okkez.net/answers/55
  - 集計結果 : http://q.okkez.net/answers/summary/55
 -->
+
 <!--    以下リンク   -->
   [3]: KansaiWorkshopUstream
   [2]: http://www.city.amagasaki.hyogo.jp/map/institution/05_009.html
