@@ -7,10 +7,9 @@
 - アクセス:
     - 最寄り駅
         - JR東海道線 「尼崎」
-
 - 費用: 
     - 実費（会場費、講師の交通費、配布物の印刷代等）の人数割をご負担ください。
-        - 参加者一律: ¥800- (予定)
+        - 参加者一律: ¥500- (予定)
 
 - 公式タグ: **rubykansai55**
 - 公式ハッシュタグ: **#rubykansai**
@@ -18,29 +17,25 @@
 ## 参加方法 ##
 - **勉強会は↓こちらから登録をお願いします。**
 
-未開設
+  http://rubykansai.doorkeeper.jp/events/1503
 
 - **懇親会は↓こちらから登録をお願いします。**
 
-未開設
+  http://rubykansai.doorkeeper.jp/events/1509
 
 ## セッション ##
 
 **発表内容**
-***未定***
-<!--
-- **初級者向けレッスン (Array & Hash) ﻿by @higakiさん**
-    - http://d.hatena.ne.jp/mas-higa/20120526/1338205090
-- **earthquake.gem || readline.so ﻿ by @no6vさん**
-    - http://www.slideshare.net/no6v/earthquakegem-or-readlineso
-- **[0mq][7] ( 時間があれば [mongrel2][8] についても)  by @zhさん**
-    - http://www.slideshare.net/zhesto/zeromq
-- **LT 少しだけ先取りRails4.0 by @kennyj_jpさん**
-    - http://www.slideshare.net/kennyj1976/rails40-13085544
-- **LT by KRP 寺戸さん**
--->
-## 懇親会 ##
+- **初級者向けレッスン ﻿by @higakiさん**
+- **Railsユーザが泣いて悔しがるERP5ならできること ﻿by かずひこさん**
+- **completion_proc について﻿ by @no6v**
+- **初級者向けレッスン﻿ by ひがきさん﻿**
+- **LT**
+    - cuzicさん
+    - かずひこさん
+    - ひがきさん
 
+## 懇親会 ##
 - 日時
     - 2012年7月21日(土) 17:30〜
 - 場所
@@ -57,7 +52,6 @@
      - 可能な限りテーブルタップ、延長コードなど持参ください。
 
  - 会場の関係でネットワークが準備できません。
-     - 有線LANが1回線ありますが、Ustreamやスタッフ用に使用させていただきます。
      - モバイルルータをお持ちの方はご持参ください。
      - また、他の参加者のために開放いただけると助かります。
 
@@ -71,11 +65,11 @@
      Ustreamによる中継は調整中です。
  - 会場内の様子を撮影した写真/動画が運営スタッフや参加者により公開されることがあります。
  - 会場内の様子や発表内容をUSTREAMで配信する可能性がありますのであらかじめご了承ください。﻿
-
+<!--
 ## アンケート ##
  - 回答ページ : http://q.okkez.net/answers/55
  - 集計結果 : http://q.okkez.net/answers/summary/55
-
+-->
 <!--    以下リンク   -->
   [3]: KansaiWorkshopUstream
   [2]: http://www.city.amagasaki.hyogo.jp/map/institution/05_009.html
