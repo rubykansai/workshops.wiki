@@ -33,6 +33,7 @@
   - https://github.com/no6v/rubykansai55
 - **初級者向けレッスン﻿ by ひがきさん﻿**
   - http://d.hatena.ne.jp/mas-higa/20120721/1342965974
+  - http://d.hatena.ne.jp/mas-higa/20120723/1343050157
 - **LT**
     - cuzicさん
     - かずひこさん
