@@ -29,7 +29,8 @@
 - **Numericクラスについて by cuzicさん**
 - **Railsユーザが泣いて悔しがるERP5ならできること ﻿by かずひこさん**
 - **completion_proc について﻿ by @no6v**
-    - http://www.slideshare.net/no6v/readline
+  - http://www.slideshare.net/no6v/readline
+  - https://github.com/no6v/rubykansai55
 - **初級者向けレッスン﻿ by ひがきさん﻿**
   - http://d.hatena.ne.jp/mas-higa/20120721/1342965974
 - **LT**
