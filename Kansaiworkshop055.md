@@ -27,6 +27,7 @@
 
 **発表内容**
 - **Numericクラスについて by cuzicさん**
+  - http://www.slideshare.net/cuzic/numeric
 - **Railsユーザが泣いて悔しがるERP5ならできること ﻿by かずひこさん**
 - **completion_proc について﻿ by @no6v**
   - http://www.slideshare.net/no6v/readline
@@ -36,6 +37,7 @@
   - http://d.hatena.ne.jp/mas-higa/20120723/1343050157
 - **LT**
     - cuzicさん
+      - http://www.slideshare.net/cuzic/ted-13765785
     - かずひこさん
     - ひがきさん
 
