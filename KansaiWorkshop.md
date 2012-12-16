@@ -13,7 +13,11 @@
 - [KansaiWorkshopUstream][3] 
 
 ## 次回予告 ##
-- 計画中
+### 第56回Ruby/Rails勉強会@関西 ###
+ - 2013年2月2日 (土) 13:00～17:00(予定)
+ - ＪＲ福島駅、新福島駅
+→詳細は[第56回Ruby/Rails勉強会@関西][70] で
+
 
 <!--
 - 今のところ未定...
@@ -106,10 +110,10 @@
 ## アイデア ##
 やりたい/やってもらいたいネタをストックしておきましょう。
 - [KansaiWorkshopIdea][6] 
-
 -->
 
 <!--     ここからリンク    -->
+  [70]: KansaiWorkshop056
   [69]: KansaiWorkshop055
   [68]: KansaiWorkshop054
   [67]: KansaiWorkshop053
