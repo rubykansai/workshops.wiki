@@ -10,41 +10,29 @@
 - 公式タグ: **rubykansai56**
 - 公式ハッシュタグ: **#rubykansai**
 
-<!--
 ## 参加方法 ##
 
-- **勉強会は↓こちらから登録をお願いします。**
+- **勉強会は↓こちらから登録をお願いします。** 
+    - URL: http://rubykansai.doorkeeper.jp/events/2535
 
-  URL
+- **懇親会は↓こちらから登録をお願いします。** 
+    - URL: http://rubykansai.doorkeeper.jp/events/2564
 
-- **懇親会は↓こちらから登録をお願いします。**
-
-  URL
--->
 
 ## プログラム (発表順) ##
-近日MLにて発表者募集予定！ <- もう募集してました。まだ募集中。
+
 MLへの参加方法は[**コチラ**][997]
 
-<!--
 変更は随時更新されます。
 
 **発表内容**
-- **Numericクラスについて by cuzicさん**
-  - http://www.slideshare.net/cuzic/numeric
-- **Railsユーザが泣いて悔しがるERP5ならできること ﻿by かずひこさん**
-- **completion_proc について﻿ by @no6v**
-  - http://www.slideshare.net/no6v/readline
-  - https://github.com/no6v/rubykansai55
-- **初級者向けレッスン﻿ by ひがきさん﻿**
-  - http://d.hatena.ne.jp/mas-higa/20120721/1342965974
-  - http://d.hatena.ne.jp/mas-higa/20120723/1343050157
-- **LT**
-    - cuzicさん
-      - http://www.slideshare.net/cuzic/ted-13765785
-    - かずひこさん
-    - ひがきさん
--->
+- **fluentd + fluent-plugins-resque による、PHPアプリケーションの非同期化と部分Rails化について  by KazkiMatz さん**
+
+- **mrubyであそぼう (仮) by ストヤン さん**
+
+- **フィボナッチ数列のつくり方 ﻿ by cuzic さん**
+
+- **初級者向けレッスン﻿(ブロック)  by ひがきさん﻿**
 
 ## 懇親会 ##
 
