@@ -33,6 +33,7 @@ MLへの参加方法は[**コチラ**][997]
 - **フィボナッチ数列のつくり方 ﻿ by cuzic さん**
 
 - **[初級者向けレッスン﻿(ブロック)][4]  by ひがきさん﻿**
+ - [演習問題 解答例][5]
 
 ## 懇親会 ##
 
@@ -79,6 +80,7 @@ MLへの参加方法は[**コチラ**][997]
   [998]: http://rubykaigi.tdiary.net/20100815.html
   [997]: https://github.com/rubykansai/workshops/wiki
 
+  [5]: http://d.hatena.ne.jp/mas-higa/20130209/1360408606
   [4]: http://d.hatena.ne.jp/mas-higa/20130202/1360077106
   [3]: http://tabelog.com/osaka/A2701/A270108/27010154/
   [2]: http://goo.gl/maps/gfemZ
