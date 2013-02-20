@@ -23,7 +23,7 @@ Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)
 ※ファイルとして取得する場合は、「リンク先を別名で保存」等で取得してください。
 
 ## 勉強会・関西Ruby会議情報
-- **[第56回Ruby/Rails勉強会@関西][5]** が 2013/2/2 に開催されました。
+- _NEW_ **[第57回Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop057)** が 2013/4/13 に開催されます。
 
 <!--
 - _NEW_ **[第55回Ruby/Rails勉強会@関西][6]が7/21に開催されます。
