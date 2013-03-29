@@ -12,14 +12,12 @@
 
 ## 参加方法 ##
 
-準備中です。
-<!--
 - **勉強会は↓こちらから登録をお願いします。** 
-    - URL: http://rubykansai.doorkeeper.jp/events/2535
+    - URL: http://rubykansai.doorkeeper.jp/events/3290
 
 - **懇親会は↓こちらから登録をお願いします。** 
-    - URL: http://rubykansai.doorkeeper.jp/events/2564
--->
+    - URL: http://rubykansai.doorkeeper.jp/events/3467
+
 
 ## プログラム (発表順) ##
 
