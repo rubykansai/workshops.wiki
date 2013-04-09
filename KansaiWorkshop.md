@@ -14,7 +14,8 @@
 
 ## 次回予告 ##
 
-- 2013年04月13日（土）13:00〜17:00（予定）
+- 2013年04月13日（土）13:00〜17:00
+- [KansaiWorkshop057](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop057)
 
 <!--
 ### 第55回Ruby/Rails勉強会@関西 ###
