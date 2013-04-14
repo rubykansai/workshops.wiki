@@ -8,8 +8,10 @@
 Ruby関西のメーリングリストに参加するには、
 
 > To: learn-ruby-in-kansai@ruby.ml.fdiary.net  
-Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)  
-本文: 一言あいさつ等。(メーリングリスト・システムの仕様により、本文がないと参加登録できません)としてメールを送信して下さい。  
+> Cc: rubykansai`_AT_`gmail.com (`_AT_`は @ に変換してください)  
+> 本文: 一言あいさつ等。(メーリングリスト・システムの仕様により、本文がないと参加登録できません)
+
+としてメールを送信して下さい。  
 メーリングリストの過去ログは、  
 [http://www.fdiary.net/ml/learn-ruby-in-kansai/][2]    
 にあります。  
