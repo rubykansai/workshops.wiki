@@ -27,6 +27,7 @@
 - **mrubyプログラミング  by kyara さん**
 
 - **earthquakegem の縦ツイプラグインの話とか by いまい さん**
+    - [発表に使ったプラグイン(改)](https://gist.github.com/no6v/5389943)
 
 - **地域Ruby会議に参加してきた話とか by むりょうい**
     - [スライド](http://www.slideshare.net/muryoimpl1/ruby-18732133)
