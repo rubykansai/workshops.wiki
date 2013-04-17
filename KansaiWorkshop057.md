@@ -33,7 +33,8 @@
     - [スライド](http://www.slideshare.net/muryoimpl1/ruby-18732133)
 
 - **初級者向けレッスン(例外) by ひがきさん﻿**
-
+    - [スライド](http://higaki-it.jp/ruby/57/print.pdf) (PDF注意)
+    - [サンプルコード](https://github.com/higaki/learn_ruby_kansai_57)
 
 ## 懇親会 ##
 
