@@ -34,7 +34,7 @@
     - [スライド](http://www.slideshare.net/muryoimpl1/ruby-18732133)
 
 - **初級者向けレッスン(例外) by ひがき さん﻿**
-    - [Ruby初級者向けレッスン 45回 ─例外─](http://d.hatena.ne.jp/mas-higa/20130413)
+    - [Ruby初級者向けレッスン 45回 ─例外─](http://d.hatena.ne.jp/mas-higa/20130413/1366381564)
 
 ## 懇親会 ##
 
