@@ -25,16 +25,16 @@
 
 **発表内容**
 - **mrubyプログラミング  by kyara さん**
+    - [「第57回 Ruby/Rails勉強会@関西」で「mrubyでの整数の割り算」について発表してきた](http://d.hatena.ne.jp/murase_syuka/20130415/1365952324)
 
 - **earthquakegem の縦ツイプラグインの話とか by いまい さん**
     - [発表に使ったプラグイン(改)](https://gist.github.com/no6v/5389943)
 
-- **地域Ruby会議に参加してきた話とか by むりょうい**
+- **地域Ruby会議に参加してきた話とか by むりょうい さん**
     - [スライド](http://www.slideshare.net/muryoimpl1/ruby-18732133)
 
-- **初級者向けレッスン(例外) by ひがきさん﻿**
-    - [スライド](http://higaki-it.jp/ruby/57/print.pdf) (PDF注意)
-    - [サンプルコード](https://github.com/higaki/learn_ruby_kansai_57)
+- **初級者向けレッスン(例外) by ひがき さん﻿**
+    - [Ruby初級者向けレッスン 45回 ─例外─](http://d.hatena.ne.jp/mas-higa/20130413)
 
 ## 懇親会 ##
 
