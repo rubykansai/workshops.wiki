@@ -28,10 +28,6 @@ Ruby関西のメーリングリストに参加するには、
 - _NEW_ [第58回Ruby/Rails勉強会@関西][6] が 2013/6/15 に開催されます。
 - [第57回Ruby/Rails勉強会@関西][5] が 2013/4/13 に開催されました。
 
-<!--
-- [第57回Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop057) が 2013/4/13 に開催されました。
--->
-
 [勉強会情報の詳細はこちらのページへどうぞ][0]
 
 
