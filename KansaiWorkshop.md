@@ -12,6 +12,11 @@
  
 - [KansaiWorkshopUstream][3] 
 
+## 会議開催予告！！！ ##
+
+- 2013年08月31日（土）9:00〜18:00(時間は予定。日付は決定!)
+    - CFP募集ページ!!! [コチラ](http://rubykansai.doorkeeper.jp/events/4154)
+
 ## 次回予告 ##
 
 - [第58回Ruby/Rails勉強会@関西][72]
