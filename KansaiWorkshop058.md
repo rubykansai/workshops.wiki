@@ -21,8 +21,11 @@
 ## プログラム (発表順) ##
 **発表内容**  
 随時更新されます。
-- **初級者向けレッスン(Test::Unit) by ひがき さん﻿**
-- 他
+- **組込みの仕事場でRubyを使う by しずとさん**
+- **TRICKコード解説 by cuzic さん**
+- **LT by 林さん、むりょういさん、西山さん**
+- **RubyKaigi2013レポート by かわばたさん**
+- **[初級者向けレッスン ───Test::Unit───](http://www.slideshare.net/higaki/learn-ruby-46) by ひがき さん﻿**
 
 <!--
 - **mrubyプログラミング  by kyara さん**
