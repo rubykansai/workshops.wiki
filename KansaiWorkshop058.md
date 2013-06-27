@@ -25,7 +25,7 @@
 - **TRICKコード解説 by cuzic さん**
 - **LT**
   - **オーストラリアに行きましょうワーキングホリデーで by 林さん**
-  - **by むりょういさん**
+  - **無問題 by むりょういさん**
   - **[Regexp.new('2.0.0') ─ Ruby 2.0.0 での正規表現の新機能 ─](http://slide.rabbit-shocker.org/authors/znz/ruby200-regexp/) by 西山さん**
 - **RubyKaigi2013の雰囲気報告 by かわばたさん**
 - **[初級者向けレッスン ─Test::Unit─](http://www.slideshare.net/higaki/learn-ruby-46) by ひがき さん﻿**
