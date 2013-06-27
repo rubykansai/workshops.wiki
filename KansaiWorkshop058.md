@@ -21,11 +21,13 @@
 ## プログラム (発表順) ##
 **発表内容**  
 随時更新されます。
-- **組込みの仕事場でRubyを使う by しずとさん**
+- **[組込みの仕事場でRubyを使う](http://shizuto.hateblo.jp/entry/2013/06/25/001227) by しずとさん**
 - **TRICKコード解説 by cuzic さん**
-- **LT by 林さん、むりょういさん**
+- **LT**
+  - **オーストラリアに行きましょうワーキングホリデーで by 林さん**
+  - **by むりょういさん**
   - **[Regexp.new('2.0.0') ─ Ruby 2.0.0 での正規表現の新機能 ─](http://slide.rabbit-shocker.org/authors/znz/ruby200-regexp/) by 西山さん**
-- **RubyKaigi2013レポート by かわばたさん**
+- **RubyKaigi2013の雰囲気報告 by かわばたさん**
 - **[初級者向けレッスン ─Test::Unit─](http://www.slideshare.net/higaki/learn-ruby-46) by ひがき さん﻿**
 
 <!--
