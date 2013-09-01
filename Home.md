@@ -25,15 +25,14 @@ Ruby関西のメーリングリストに参加するには、
 ※ファイルとして取得する場合は、「リンク先を別名で保存」等で取得してください。
 
 ## 勉強会・関西Ruby会議情報
-- _NEW_ [第58回Ruby/Rails勉強会@関西][6] が 2013/6/15 に開催されます。
-- [第57回Ruby/Rails勉強会@関西][5] が 2013/4/13 に開催されました。
+- [関西Ruby会議05][6] が 2013/8/31 に開催されました。
 
 [勉強会情報の詳細はこちらのページへどうぞ][0]
 
 
 <!-- links   -->
 
-  [6]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop058
+  [6]: http://regional.rubykaigi.org/kansai05
   [5]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop057
   [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
