@@ -12,12 +12,14 @@
  
 - [KansaiWorkshopUstream][3] 
 
+<!--
 ## 会議開催予告！！！ ##
 
 - 2013年08月31日（土）9:00〜18:00(時間は予定。日付は決定!)
     - 詳細 [コチラ](http://regional.rubykaigi.org/kansai05)
     - 参加登録ページ [コチラ](http://rubykansai.doorkeeper.jp/events/4182)
     - CFP募集ページ [コチラ](http://rubykansai.doorkeeper.jp/events/4154)
+-->
 
 ## 次回予告 ##
 
@@ -43,6 +45,7 @@
 
 ## 過去のイベント ##
 
+ - [関西Ruby会議05](http://regional.rubykaigi.org/kansai05) (2013/08/31)
  - [第58回Ruby/Rails勉強会@関西][72] (2013/06/15)
  - [第57回Ruby/Rails勉強会@関西][71] (2013/04/13)
  - [第56回Ruby/Rails勉強会@関西][70] (2013/02/02)
