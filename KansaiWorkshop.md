@@ -26,6 +26,7 @@
 ### 第59回Ruby/Rails勉強会@関西 ###
  - 2013年01月25日 (土) 13:00～17:00
  - 大阪情報コンピュータ専門学校（OIC）
+→詳細は[第59回Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop059) で
 
 <!--
 ### 第55回Ruby/Rails勉強会@関西 ###
