@@ -23,30 +23,17 @@
 
 ## 次回予告 ##
 
-### 第59回Ruby/Rails勉強会@関西 ###
- - 2013年01月25日 (土) 13:00～17:00
- - 大阪情報コンピュータ専門学校（OIC）
-→詳細は[第59回Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop059) で
-
+3月末くらいを予定
 <!--
-### 第55回Ruby/Rails勉強会@関西 ###
- - 2012年07月21日 (土) 13:00～17:00(予定)
- - ＪＲ尼崎駅　至近
-→詳細は[第55回Ruby/Rails勉強会@関西][69] で
-
-### 第54回Ruby/Rails勉強会@関西 ###
- - 2012年05月26日 (土) 13:00～17:00(予定)
- - KRP 京都リサーチパーク ルーム2B  
-→詳細は[第54回Ruby/Rails勉強会@関西][68] で
-
-### 第53回Ruby/Rails勉強会@関西
- - 2012年01月28日 (土) 13:00～17:00(予定)
- - OIC 大阪コンピューター専門学校  
-→詳細は[第53回Ruby/Rails勉強会@関西][67] で
+### 第59回Ruby/Rails勉強会@関西 ###
+ - 2014年01月25日 (土) 13:00～17:00
+ - 大阪情報コンピュータ専門学校（OIC）
+→詳細は[第59回Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/) で
 -->
 
 ## 過去のイベント ##
 
+ - [第59回Ruby/Rails勉強会@関西][73] (2014/01/25)
  - [関西Ruby会議05](http://regional.rubykaigi.org/kansai05) (2013/08/31)
  - [第58回Ruby/Rails勉強会@関西][72] (2013/06/15)
  - [第57回Ruby/Rails勉強会@関西][71] (2013/04/13)
@@ -122,6 +109,7 @@
 -->
 
 <!--     ここからリンク    -->
+  [73]: KansaiWorkshop059
   [72]: KansaiWorkshop058
   [71]: KansaiWorkshop057
   [70]: KansaiWorkshop056
