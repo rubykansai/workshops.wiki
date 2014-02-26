@@ -23,12 +23,14 @@
 
 ## 次回予告 ##
 
-3月末くらいを予定
+### 第60回Ruby/Rails勉強会@関西 ###
+ - 2014年03月29日 (土) 13:00～17:00
+ - グランフロント大阪 北館 7F ナレッジサロン
+
+→詳細は[第60回Ruby/Rails勉強会@関西][74]で
+
 <!--
-### 第59回Ruby/Rails勉強会@関西 ###
- - 2014年01月25日 (土) 13:00～17:00
- - 大阪情報コンピュータ専門学校（OIC）
-→詳細は[第59回Ruby/Rails勉強会@関西](https://github.com/rubykansai/workshops/wiki/) で
+3月末くらいを予定
 -->
 
 ## 過去のイベント ##
@@ -109,7 +111,8 @@
 -->
 
 <!--     ここからリンク    -->
-  [73]: KansaiWorkshop059
+  [74]: KansaiWorkshop060
+  [73]: Kansaiworkshop059
   [72]: KansaiWorkshop058
   [71]: KansaiWorkshop057
   [70]: KansaiWorkshop056
