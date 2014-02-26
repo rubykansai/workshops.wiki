@@ -16,24 +16,21 @@ Ruby関西のメーリングリストに参加するには、
 [http://www.fdiary.net/ml/learn-ruby-in-kansai/][2]    
 にあります。  
 
-
 メーリングリストの使い方は [http://quickml.com/usage.html][3]  をご覧ください。
-
 
 ## イベントカレンダー ##
 [ics形式ファイル][4]  
 ※ファイルとして取得する場合は、「リンク先を別名で保存」等で取得してください。
 
 ## 勉強会・関西Ruby会議情報
-- [第59回 Ruby/Rails勉強会@関西][6] が 2014/1/25 に開催されました。
+- [第59回 Ruby/Rails勉強会@関西][5] が 2014/1/25 に開催されました。
+- [第60回 Ruby/Rails勉強会@関西][6] が 2014/3/29 に予定されています。
 
 [勉強会情報の詳細はこちらのページへどうぞ][0]
 
-
 <!-- links   -->
-
-  [6]: https://github.com/rubykansai/workshops/wiki/Kansaiworkshop059
-  [5]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop057
+  [6]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop060
+  [5]: https://github.com/rubykansai/workshops/wiki/Kansaiworkshop059
   [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
   [2]: http://www.fdiary.net/ml/learn-ruby-in-kansai/
