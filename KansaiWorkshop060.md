@@ -14,8 +14,10 @@
 
 - **発表者の申し込みはコチラ**
     - URL: http://rubykansai.doorkeeper.jp/events/9212
+
 - **勉強会は↓こちらから登録をお願いします。** 
     - URL: http://rubykansai.doorkeeper.jp/events/9215
+
 - **懇親会も予定していますが、現在調整中です。**
 
 <!--
@@ -23,21 +25,21 @@
     - URL: http://rubykansai.doorkeeper.jp/events/8077
 -->
 
-## プログラム (発表順) ##
+## プログラム ##
 
-未定
-<!-- 
 **発表内容**  
 随時更新されます。
-- **[組込みの仕事場でRubyを使う](http://shizuto.hateblo.jp/entry/2013/06/25/001227) by しずとさん**
-- **TRICKコード解説 by cuzic さん**
+- **Ruby初級者向けレッスン --ArrayとHash-- by ひがきさん**
+
+- **Railsで開発中のWEBサービスについて by 辻大地さん**
+
+- **whats.beの事例紹介 by Kousuke Takeuchiさん**
+
+- **RSpec+Railsの自動化ノウハウについて by 伊藤淳一さん﻿**
+
 - **LT**
-  - **オーストラリアに行きましょうワーキングホリデーで by 林さん**
-  - **無問題 by むりょういさん**
-  - **[Regexp.new('2.0.0') ─ Ruby 2.0.0 での正規表現の新機能 ─](http://slide.rabbit-shocker.org/authors/znz/ruby200-regexp/) by 西山さん**
-- **RubyKaigi2013の雰囲気報告 by かわばたさん**
-- **[初級者向けレッスン ─Test::Unit─](http://www.slideshare.net/higaki/learn-ruby-46) by ひがき さん﻿**
--->
+  - **さくらのクラウド3分間クッキング「Ruby on Railsインストール」 by オオスミユキマサさん**
+
 <!--
 - **mrubyプログラミング  by kyara さん**
     - [「第57回 Ruby/Rails勉強会@関西」で「mrubyでの整数の割り算」について発表してきた](http://d.hatena.ne.jp/murase_syuka/20130415/1365952324)
@@ -93,7 +95,6 @@
 <!--
 ## チャットと中継 ##
  - [Ruby勉強会@関西 Ustream.tv による中継とチャット][999] 
-
 
 ## アンケート ##
  - http://q.okkez.net/subjects/54
