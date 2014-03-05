@@ -18,12 +18,8 @@
 - **勉強会は↓こちらから登録をお願いします。** 
     - URL: http://rubykansai.doorkeeper.jp/events/9215
 
-- **懇親会も予定していますが、現在調整中です。**
-
-<!--
 - **懇親会は↓こちらから登録をお願いします。** 
-    - URL: http://rubykansai.doorkeeper.jp/events/8077
--->
+    - URL: http://rubykansai.doorkeeper.jp/events/9508
 
 ## プログラム ##
 
@@ -61,26 +57,16 @@
 ## 懇親会 ##
 
 - 日時
-    - 調整中
-    - 「2014年3月29日(土) 18:00～」を予定しています。
+    - 2014年3月29日(土) 17:30～
 - 場所
-    - 調整中
-
-<!--
-    - [海鮮居酒屋 志なのすけ 上六店][7]
+    - [和風居酒屋 鶏っく 大阪駅前うめきた店][7]
     - [GoogleMaps][6]
--->
 
 - 会費
-    - 調整中
-    - 社会人 4,500円, 学生 4,000円くらいを予定しています。
-
-<!--
-    - 社会人 3,800円, 学生 2,500円
--->
+    - 社会人 4,000円, 学生 2,500円
 
 - 定員
-    - 15名程度
+    - 20名
 
 ## 会場設備とノート PC の持ち込みについて ##
  - 電源コンセントが充分にありません。
@@ -109,8 +95,8 @@
   [998]: http://rubykaigi.tdiary.net/20100815.html
   [997]: https://github.com/rubykansai/workshops/wiki
 
-  [7]: http://goo.gl/bwgKxO
-  [6]: http://goo.gl/uKOZFs
+  [7]: http://goo.gl/XYfqsC
+  [6]: https://goo.gl/maps/GvDGU
   [5]: http://d.hatena.ne.jp/mas-higa/20130209/1360408606
   [4]: http://d.hatena.ne.jp/mas-higa/20130202/1360077106
   [3]: http://r.gnavi.co.jp/k029400/
