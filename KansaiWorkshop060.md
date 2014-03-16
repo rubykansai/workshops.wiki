@@ -31,7 +31,7 @@
 
 - **whats.beの事例紹介 by Kousuke Takeuchiさん**
 
-- **RSpec+Railsの自動化ノウハウについて by 伊藤淳一さん﻿**
+- **How to upgrade your Rails application to RSpec 3 (仮) by 伊藤淳一さん﻿**
 
 - **正規表現の先読みについて by 西山和弘さん﻿**
 
