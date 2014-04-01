@@ -25,7 +25,7 @@
 
 **発表内容**  
 随時更新されます。
-- **Ruby初級者向けレッスン --ArrayとHash-- by ひがきさん**
+- **[Ruby初級者向けレッスン ── ArrayとHash](http://www.slideshare.net/higaki/ruby-48-array-hash) by ひがきさん**
 
 - **Railsで開発中のWEBサービスについて by 辻大地さん**
 
