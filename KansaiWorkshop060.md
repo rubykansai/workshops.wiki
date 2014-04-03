@@ -35,7 +35,7 @@
   - 資料：[How to upgrade your Rails application to RSpec 3](http://www.slideshare.net/JunichiIto/how-toupgradeyourrailsapplicationtor-spec3)
   - 伊藤さんの勉強会についてのブログ：[「RSpec 2からRSpec 3へ移行する方法」を発表してきました #rubykansai](http://blog.jnito.com/entry/2014/03/30/082620)
 
-- **正規表現の先読みについて by 西山和弘さん﻿**
+- **正規表現の先読みについて by 西山和広さん﻿**
 
 - **LT**
   - **さくらのクラウド3分間クッキング「Ruby on Railsインストール」 by オオスミユキマサさん**
