@@ -36,9 +36,10 @@
 
 - **DSLの作り方 by Sixeightさん**
 
-- **Rails4とレガシーDBを使ってハマったところについて by Kentaro Kawanoさん﻿**
-
 - **Ruby × NoSQL × Data Science by 竹内 宏佑さん﻿**
+
+- **LT**
+  - **Rails4とレガシーDBを使ってハマったところについて by Kentaro Kawanoさん﻿**
 
 <!--
 - **mrubyプログラミング  by kyara さん**
