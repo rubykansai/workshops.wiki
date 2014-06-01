@@ -31,6 +31,7 @@
 - ~~**Rubyで作るBT（Boke-Tukkomi）関連図 by kobaさん﻿**~~
 
 - **jekyll や liquid で爆速でチェンジログを公開する by ogomさん**
+  - [発表のスライドと補足](http://ogom.github.io/2014/05/31/KansaiWorkshop061.html)
 
 - **Ruby初級者向けレッスン ── クラス 知っているようで知らないクラスの作り方 by ひがきさん**
 
