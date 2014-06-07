@@ -42,7 +42,7 @@
 - **Vagrant by 大林さん** (急遽発表頂きました)
 
 - **LT**
-  - **Rails4とレガシーDBを使ってハマったところについて by Kentaro Kawanoさん﻿**
+  - **[Ruby初心者がRroongaを使って全文検索してみた](http://www.slideshare.net/naoa_y/ruby-kansai20140531rubykansai20140531) by Naoyaさん**
 
 ## 会場設備とノート PC の持ち込みについて ##
  - 電源コンセントが充分にありません。
