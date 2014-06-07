@@ -33,7 +33,7 @@
 - **jekyll や liquid で爆速でチェンジログを公開する by ogomさん**
   - [発表のスライドと補足](http://ogom.github.io/2014/05/31/KansaiWorkshop061.html)
 
-- **Ruby初級者向けレッスン ── クラス 知っているようで知らないクラスの作り方 by ひがきさん**
+- **[Ruby初級者向けレッスン ── クラス](http://www.slideshare.net/higaki/ruby-49class) 知っているようで知らないクラスの作り方 by ひがきさん**
 
 - **DSLの作り方 by Sixeightさん**
 
