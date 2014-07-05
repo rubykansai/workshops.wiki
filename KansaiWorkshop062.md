@@ -56,6 +56,7 @@
   [999]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
   [998]: http://rubykaigi.tdiary.net/20100815.html
 
+  [5]: http://www.ruby-b.com/
   [4]: https://goo.gl/maps/GvDGU
   [3]: http://r.gnavi.co.jp/k029400/
   [2]: http://goo.gl/TRL5L6
