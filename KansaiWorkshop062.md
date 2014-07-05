@@ -16,7 +16,7 @@
     - URL: 準備中
 
 - **勉強会は↓こちらからでした。** 
-    - URL: 準備中
+    - URL: http://rubykansai.doorkeeper.jp/events/13160
 
 <!--
 - **懇親会は↓こちらから登録をお願いします。** 
