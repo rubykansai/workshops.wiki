@@ -12,10 +12,10 @@
 
 ## 参加方法 ##
 
-- **発表者の申し込みはコチラでした**
-    - URL: 準備中
+- **発表者の申し込みはコチラです**
+    - URL: http://rubykansai.doorkeeper.jp/events/13248
 
-- **勉強会は↓こちらからでした。** 
+- **勉強会の申し込みはコチラです** 
     - URL: http://rubykansai.doorkeeper.jp/events/13160
 
 <!--
