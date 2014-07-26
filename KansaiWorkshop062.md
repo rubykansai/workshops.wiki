@@ -26,11 +26,11 @@
 ## プログラム ##
 
 **発表内容**  
-- **Rubyで作るクローラー** by **ササキさん**
+- **[Rubyで作るクローラー](http://www.slideshare.net/takurosasaki/ruby-crawler)** by **ササキさん**
 - **RailsGirlsOsakaに参加して思ったこと** by **to_ueda さん**
 - **ちょっとしたTipsの提案をします** by **pinzolo さん**
 - **るびまの告知** by **muryoimpl さん**
-- **Railsで実装されているGitLabのGit Flow GitLab実践入門 Merge Requestによる開発** by **ogamori さん**
+- **[Railsで実装されているGitLabのGit Flow GitLab実践入門 Merge Requestによる開発](https://speakerdeck.com/ogom/gitlab-flow)** by **ogamori さん**
 - **[Ruby初級者向けレッスン 50回 ブロック](http://www.slideshare.net/higaki/learn-ruby-50)** by **ひがき さん**
 - **@IT Rails4入門記事をツッコもう** by **川端さん**
 
