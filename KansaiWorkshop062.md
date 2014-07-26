@@ -31,7 +31,7 @@
 - **ちょっとしたTipsの提案をします** by **pinzolo さん**
 - **るびまの告知** by **muryoimpl さん**
 - **Railsで実装されているGitLabのGit Flow GitLab実践入門 Merge Requestによる開発** by **ogamori さん**
-- **Ruby初級者向けレッスン** by **ひがき さん**
+- **[Ruby初級者向けレッスン 50回 ブロック](http://www.slideshare.net/higaki/learn-ruby-50)** by **ひがき さん**
 - **@IT Rails4入門記事をツッコもう** by **川端さん**
 
 ## 会場設備とノート PC の持ち込みについて ##
