@@ -26,9 +26,13 @@
 ## プログラム ##
 
 **発表内容**  
-随時更新されます。
-
-詳細未定
+- **Rubyで作るクローラー** by **ササキさん**
+- **RailsGirlsOsakaに参加して思ったこと** by **to_ueda さん**
+- **ちょっとしたTipsの提案をします** by **pinzolo さん**
+- **るびまの告知** by **muryoimpl さん**
+- **Railsで実装されているGitLabのGit Flow GitLab実践入門 Merge Requestによる開発** by **ogamori さん**
+- **Ruby初級者向けレッスン** by **ひがき さん**
+- **@IT Rails4入門記事をツッコもう** by **川端さん**
 
 ## 会場設備とノート PC の持ち込みについて ##
  - 電源コンセントが充分にありません。
