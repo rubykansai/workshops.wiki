@@ -35,6 +35,8 @@
 
 ## 過去のイベント ##
 
+ - [第62回Ruby/Rails勉強会@関西][76] (2014/07/26)
+ - [第61回Ruby/Rails勉強会@関西][75] (2014/05/31)
  - [第60回Ruby/Rails勉強会@関西][74] (2014/03/29)
  - [第59回Ruby/Rails勉強会@関西][73] (2014/01/25)
  - [関西Ruby会議05](http://regional.rubykaigi.org/kansai05) (2013/08/31)
@@ -112,6 +114,7 @@
 -->
 
 <!--     ここからリンク    -->
+  [76]: KansaiWorkshop062
   [75]: KansaiWorkshop061
   [74]: KansaiWorkshop060
   [73]: Kansaiworkshop059
