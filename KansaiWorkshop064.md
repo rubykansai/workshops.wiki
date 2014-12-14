@@ -22,11 +22,11 @@
 
 **発表内容**  
 
-* 名付け親システム by cuzicさん
-* Ruby/SDL2 のはなし by 大林一平さん
-* 史上最安易／できるだけ速く数を数えたい by pico1aさん
-* Drawing Driven Development by ogomrさん
-* Ruby初級者向けレッスン 51回 例外 by ひがきさん
+* **名付け親システム** by **cuzic** さん
+* **Ruby/SDL2 のはなし** by **大林一平** さん
+* **史上最安易／できるだけ速く数を数えたい** by **pico1a** さん
+* **Drawing Driven Development** by **ogomr** さん
+* **Ruby初級者向けレッスン 51回 例外** by **ひがき** さん
 
 ## 会場設備とノート PC の持ち込みについて ##
  - 電源コンセントが充分にありません。
