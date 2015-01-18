@@ -12,10 +12,13 @@
 
 ## 参加方法 ##
 
-- **勉強会の申し込みはコチラです** 
+- **発表者の申し込みはコチラからお願いします。**
+    - URL: http://rubykansai.doorkeeper.jp/events/17349
+
+- **勉強会の申し込みはコチラからお願いします。** 
     - URL: http://rubykansai.doorkeeper.jp/events/17347
 
-- **懇親会は↓こちらから登録をお願いします。** 
+- **懇親会の申し込みはコチラからお願いします。** 
     - URL: http://rubykansai.doorkeeper.jp/events/17348
 
 ## プログラム ##
@@ -45,10 +48,8 @@
 ## チャットと中継 ##
  - [Ruby勉強会@関西 Ustream.tv による中継とチャット][999] 
 
-<!--
 ## アンケート ##
- - http://q.okkez.net/subjects/54
--->
+ - https://rubykansai.typeform.com/to/tn3AvU
 
 <!--    以下リンク   -->
   [999]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
