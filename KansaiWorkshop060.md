@@ -87,10 +87,9 @@
 <!--
 ## チャットと中継 ##
  - [Ruby勉強会@関西 Ustream.tv による中継とチャット][999] 
-
-## アンケート ##
- - http://q.okkez.net/subjects/54
 -->
+## アンケート ##
+ - https://rubykansai.typeform.com/to/RaDakS
 
 <!--    以下リンク   -->
   [999]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshopUstream
