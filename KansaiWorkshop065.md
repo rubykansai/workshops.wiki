@@ -25,19 +25,19 @@
 
 **発表内容**  
 
-* Railsの見える化 開発 (API編) by [@ogomr](https://twitter.com/ogomr) さん
+* **Railsの見える化 開発 (API編)** by [@ogomr](https://twitter.com/ogomr) さん
 
-* RubyでBCCWJを弄ぶ/「ビッグデータで遊ぶ」という贅沢 by [@pico1a](https://twitter.com/pico1a) さん
+* **RubyでBCCWJを弄ぶ/「ビッグデータで遊ぶ」という贅沢** by [@pico1a](https://twitter.com/pico1a) さん
 
-* (仮) 出来る! OSSのGemをソースコードリーディング! by [@taiyop](https://twitter.com/taiyop) さん
+* (仮) **出来る! OSSのGemをソースコードリーディング!** by [@taiyop](https://twitter.com/taiyop) さん
 
-* Rubyコミュニティｘ企業 by Tomo Takamiya さん
+* **Rubyコミュニティｘ企業** by Tomo Takamiya さん
 
-* Wakayama.rbボードの紹介 by Minao Yamamoto さん ( [@momoonga](https://twitter.com/momoonga) )
+* **Wakayama.rbボードの紹介** by Minao Yamamoto さん ( [@momoonga](https://twitter.com/momoonga) )
 
-* Medaka.rb活動概要 by Matsuda Shinichi さん ( [@matsushin11](https://twitter.com/matsushin11) )
+* **Medaka.rb活動概要** by Matsuda Shinichi さん ( [@matsushin11](https://twitter.com/matsushin11) )
 
-* New Features in Rails 4.2 by むらじゅん さん ( [@murajun1978](https://twitter.com/murajun1978) )
+* **New Features in Rails 4.2** by むらじゅん さん ( [@murajun1978](https://twitter.com/murajun1978) )
 
 * (調整中) by Masahiro Nakagawa さん ( [@repeatedly](https://twitter.com/repeatedly) )
 
