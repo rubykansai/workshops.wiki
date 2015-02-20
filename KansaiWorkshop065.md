@@ -25,22 +25,23 @@
 
 **発表内容**  
 
-* **Railsの見える化 開発 (API編)** by [@ogomr](https://twitter.com/ogomr) さん
+* **New Features in Rails 4.2** by むらじゅん さん ( [@murajun1978](https://twitter.com/murajun1978) )
 
-* **RubyでBCCWJを弄ぶ/「ビッグデータで遊ぶ」という贅沢** by [@pico1a](https://twitter.com/pico1a) さん
+* **Ruby 2.0 以降の変更をふりかえる** by 西村 友裕 さん ( [@sixeight](https://twitter.com/tomohi_ro) )
 
-* (仮) **出来る! OSSのGemをソースコードリーディング!** by [@taiyop](https://twitter.com/taiyop) さん
-
-* **Rubyコミュニティｘ企業** by Tomo Takamiya さん
+* **RubyでBCCWJを弄ぶ/「ビッグデータで遊ぶ」という贅沢** by koba さん ( [@pico1a](https://twitter.com/pico1a) )
 
 * **Wakayama.rbボードの紹介** by Minao Yamamoto さん ( [@momoonga](https://twitter.com/momoonga) )
 
+* **Rubyコミュニティｘ企業** by Tomo Takamiya さん
+
 * **Medaka.rb活動概要** by Matsuda Shinichi さん ( [@matsushin11](https://twitter.com/matsushin11) )
 
-* **New Features in Rails 4.2** by むらじゅん さん ( [@murajun1978](https://twitter.com/murajun1978) )
+* **Gemをコードリーディングしてみよう！** by Taiyo Akashi さん ( [@taiyop](https://twitter.com/taiyop) )
 
-* (調整中) by Masahiro Nakagawa さん ( [@repeatedly](https://twitter.com/repeatedly) )
+* **Railsの見える化 開発 (API編)** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
+* **Treasure DataでのRubyの利用** by Masahiro Nakagawa さん ( [@repeatedly](https://twitter.com/repeatedly) )
 
 ## 会場設備とノート PC の持ち込みについて ##
 - 電源コンセントが充分にありません。
