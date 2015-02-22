@@ -27,11 +27,17 @@
 
 * **New Features in Rails 4.2** by むらじゅん さん ( [@murajun1978](https://twitter.com/murajun1978) )
 
+  slide: [New Features in Rails 4.2](https://speakerdeck.com/murajun1978/new-features-in-rails-4-dot-2)
+
 * **Ruby 2.0 以降の変更をふりかえる** by 西村 友裕 さん ( [@sixeight](https://twitter.com/tomohi_ro) )
+
+  slide: [シュッとふりかえるRuby2.0以降](https://speakerdeck.com/sixeight/siyututohurikaeru-ruby-2-dot-0-yi-jiang)
 
 * **RubyでBCCWJを弄ぶ/「ビッグデータで遊ぶ」という贅沢** by koba さん ( [@pico1a](https://twitter.com/pico1a) )
 
 * **Wakayama.rbボードの紹介** by Minao Yamamoto さん ( [@momoonga](https://twitter.com/momoonga) )
+
+  slide: [Wakayama.rbボードの紹介](http://www.slideshare.net/MinaoYamamoto/ruby-44939067)
 
 * **Rubyコミュニティｘ企業** by Tomo Takamiya さん
 
@@ -39,9 +45,20 @@
 
 * **Gemをコードリーディングしてみよう！** by Taiyo Akashi さん ( [@taiyop](https://twitter.com/taiyop) )
 
+  slide: [Gemを読む技術 -Gemの全体像を理解するための手法-](http://www.slideshare.net/taiyoakashi/ruby-44950743)
+
 * **Railsの見える化 開発 (API編)** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
+  slide: [Cassette Rack Alchemist](https://speakerdeck.com/ogom/caracal)  
+  補足: [Caracalとカラカルさん](http://white-panda-bef5ea6775f68651.znlc.jp/wordpress/?p=114)  
+  GitHub:
+    - [CassetteRack](https://github.com/ogom/cassette-rack)
+    - [smartdc](https://github.com/ogom/ruby-smartdc)
+    - [DDD for Rails Implemeting Example]
+
 * **Treasure DataでのRubyの利用** by Masahiro Nakagawa さん ( [@repeatedly](https://twitter.com/repeatedly) )
+
+  slide: [Fluentd -Unified Logging Layer-](http://www.slideshare.net/repeatedly/fluentd-rubykansai-65)
 
 ## 会場設備とノート PC の持ち込みについて ##
 - 電源コンセントが充分にありません。
