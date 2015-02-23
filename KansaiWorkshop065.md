@@ -50,11 +50,11 @@
 * **Railsの見える化 開発 (API編)** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
   slide: [Cassette Rack Alchemist](https://speakerdeck.com/ogom/caracal)  
-  補足: [Caracalとカラカルさん](http://white-panda-bef5ea6775f68651.znlc.jp/wordpress/?p=114)  
+  補足: [Caracalとカラカルさん](http://white-panda-bef5ea6775f68651.znlc.jp/wordpress/archives/114)  
   GitHub:
     - [CassetteRack](https://github.com/ogom/cassette-rack)
     - [smartdc](https://github.com/ogom/ruby-smartdc)
-    - [DDD for Rails Implemeting Example]
+    - [DDD for Rails Implemeting Example](https://github.com/hommachirb/rails-ddd) 
 
 * **Treasure DataでのRubyの利用** by Masahiro Nakagawa さん ( [@repeatedly](https://twitter.com/repeatedly) )
 
