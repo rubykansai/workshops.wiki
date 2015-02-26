@@ -41,6 +41,8 @@
 
 * **Rubyコミュニティｘ企業** by Tomo Takamiya さん
 
+  slide: [Rubyコミュニティ X 企業 -ビジネス向けに続き、コミュニティ向けに-](http://goo.gl/tYPMzc)
+
 * **Medaka.rb活動概要** by Matsuda Shinichi さん ( [@matsushin11](https://twitter.com/matsushin11) )
 
 * **Gemをコードリーディングしてみよう！** by Taiyo Akashi さん ( [@taiyop](https://twitter.com/taiyop) )
