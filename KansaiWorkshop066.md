@@ -25,27 +25,13 @@
 
 **発表内容** 
 
-詳細未定。 
+* **RailsチュートリアルとRailsガイドを支える技術 - なぜ僕達は作ろうと思ったのか?** by Yohei Yasukawa さん ( [@yasulab](https://twitter.com/yasulab) )
 
-<!--
-* **New Features in Rails 4.2** by むらじゅん さん ( [@murajun1978](https://twitter.com/murajun1978) )
+* **GitLab Flow** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
-* **Ruby 2.0 以降の変更をふりかえる** by 西村 友裕 さん ( [@sixeight](https://twitter.com/tomohi_ro) )
+* **Ruby初級者向けレッスン** by higaki さん ( [@higaki](https://twitter.com/higaki) )
 
-* **RubyでBCCWJを弄ぶ/「ビッグデータで遊ぶ」という贅沢** by koba さん ( [@pico1a](https://twitter.com/pico1a) )
 
-* **Wakayama.rbボードの紹介** by Minao Yamamoto さん ( [@momoonga](https://twitter.com/momoonga) )
-
-* **Rubyコミュニティｘ企業** by Tomo Takamiya さん
-
-* **Medaka.rb活動概要** by Matsuda Shinichi さん ( [@matsushin11](https://twitter.com/matsushin11) )
-
-* **Gemをコードリーディングしてみよう！** by Taiyo Akashi さん ( [@taiyop](https://twitter.com/taiyop) )
-
-* **Railsの見える化 開発 (API編)** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
-
-* **Treasure DataでのRubyの利用** by Masahiro Nakagawa さん ( [@repeatedly](https://twitter.com/repeatedly) )
--->
 
 ## 会場設備とノート PC の持ち込みについて ##
 - 電源コンセントが充分にありません。
