@@ -25,11 +25,14 @@
 
 **発表内容** 
 
-* **RailsチュートリアルとRailsガイドを支える技術 - なぜ僕達は作ろうと思ったのか?** by Yohei Yasukawa さん ( [@yasulab](https://twitter.com/yasulab) )
-
 * **GitLab Flow** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
-* [**Ruby初級者向けレッスン**](http://www.slideshare.net/higaki/ruby-47415919) by higaki さん ( [@higaki](https://twitter.com/higaki) )
+* **ノンプログラマーが6ヶ月でWebサービスを作る課程で感じた事** by soheiyagi さん ( [@soheiyagi](https://twitter.com/soheiyagi) )
+
+* **ハマるRuby** kmdsbng さん ( [@kmdsbng](https://twitter.com/kmdsbng) )
+
+* [**Ruby初級者向けレッスン**](http://www.slideshare.net/higaki/ruby-47415919) by higaki さん ( [@higaki](https://twitter.com/higaki) )  
+[解答例](https://github.com/higaki/learn_ruby_kansai_66)
 
 
 
