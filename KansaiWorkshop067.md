@@ -1,7 +1,7 @@
 ## 第67回 Ruby関西 勉強会 (運営: [Ruby関西][1])
 - 日時:  2015年6月13日(土) 13:00～17:00
 - 場所: [京都女子大学](http://www.kyoto-wu.ac.jp/)
--- [交通アクセス](http://www.kyoto-wu.ac.jp/access/index.html)
+  - [交通アクセス](http://www.kyoto-wu.ac.jp/access/index.html)
 - 会場: 調整中
 - 収容人数: 60人
 - 費用: 
