@@ -29,7 +29,7 @@
 
 * **GitLab Flow** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
-* **Ruby初級者向けレッスン** by higaki さん ( [@higaki](https://twitter.com/higaki) )
+* [**Ruby初級者向けレッスン**](http://www.slideshare.net/higaki/ruby-47415919) by higaki さん ( [@higaki](https://twitter.com/higaki) )
 
 
 
