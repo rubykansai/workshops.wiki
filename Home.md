@@ -14,16 +14,14 @@ Ruby関西だけでなく、関西圏の各Rubyistコミュニティの情報も
 
 ## 勉強会・関西Ruby会議情報
 
-- [第65回 Ruby/Rails勉強会@関西][5] が 2014/2/21 に開催されました。
+- [第66回 Ruby関西 勉強会](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop066) が 2015/4/25 に開催されました。
 
-- [第66回 Ruby/Rails勉強会@関西][6] が 2015/4/25 に予定されています。
+- [第67回 Ruby関西 勉強会](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop067) が 2015/6/13 に予定されています。
 
 勉強会情報の詳細は[コチラ][0]のページへどうぞ
 
 <!-- links -->
   [7]: https://www.facebook.com/RubyKansai
-  [6]: https://github.com/rubykansai/workshops/wiki/KansaiWorkshop066
-  [5]: https://github.com/rubykansai/workshops/wiki/Kansaiworkshop065
   [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
   [2]: http://www.fdiary.net/ml/learn-ruby-in-kansai/
