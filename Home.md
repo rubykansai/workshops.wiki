@@ -1,6 +1,6 @@
 ## 「Ruby 関西」とは？ #
 
-[Ruby勉強会@関西][0] や [Rails 勉強会＠関西][1] など、関西での Ruby に関する
+[Ruby関西 勉強会][0] [関西Ruby会議][8]など、関西での Ruby に関する
 イベントの主体となるコミュニティです。
 
 ## facebook #
@@ -21,6 +21,7 @@ Ruby関西だけでなく、関西圏の各Rubyistコミュニティの情報も
 勉強会情報の詳細は[コチラ][0]のページへどうぞ
 
 <!-- links -->
+  [8]: http://regional.rubykaigi.org/kansai06/changelog/
   [7]: https://www.facebook.com/RubyKansai
   [4]: https://raw.github.com/rubykansai/workshops/master/workshop/ruby_kansai.ics
   [3]: http://quickml.com/usage.html
