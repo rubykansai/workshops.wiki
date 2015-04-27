@@ -27,7 +27,7 @@
 
 * **GitLab Flow** by ogom さん ( [@ogomr](https://twitter.com/ogomr) )
 
-* **ノンプログラマーが6ヶ月でWebサービスを作る課程で感じた事** by 八木創平 さん ( [@soheiyagi](https://twitter.com/soheiyagi) )
+* [**ノンプログラマーが6ヶ月でWebサービスを作る課程で感じた事**](http://www.slideshare.net/soheiyagi/ruby20150425) by 八木創平 さん ( [@soheiyagi](https://twitter.com/soheiyagi) )
 
 * **ハマるRuby** kmdsbng さん ( [@kmdsbng](https://twitter.com/kmdsbng) )
 
