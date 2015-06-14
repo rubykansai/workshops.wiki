@@ -33,6 +33,7 @@
 * **正規表現の \z の話** by [Kazuhiro NISHIYAMA](https://twitter.com/znz) さん
 
 * [**Ruby初級者向けレッスン 53回** ───ArrayとHash](http://www.slideshare.net/higaki/learn-ruby53) by [ひがき](https://twitter.com/higaki) さん
+[解答例](https://github.com/higaki/learn_ruby_kansai_67)
 
 
 ## 会場設備とノート PC の持ち込みについて ##
