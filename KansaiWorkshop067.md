@@ -24,7 +24,15 @@
 
 **発表内容** 
 
-募集中です。
+* **ドメイン駆動設計とRuby** by [@ogom](https://twitter.com/ogomr) さん
+
+* **ある教育系のサービスを開発してきた裏側** by [ささたつ](https://twitter.com/sasata299) (Tatsuya Sasaki) さん
+
+* **Ruby で操る AWS** by [ささきたくろう](https://twitter.com/dkfj) さん
+
+* **正規表現の \z の話** by [Kazuhiro NISHIYAMA](https://twitter.com/znz) さん
+
+* **Ruby初級者向けレッスン 53回** ───ArrayとHash by [ひがき](https://twitter.com/higaki) さん
 
 
 ## 会場設備とノート PC の持ち込みについて ##
