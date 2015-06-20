@@ -2,7 +2,7 @@
 - 日時:  2015年6月13日(土) 13:00～17:00
 - 場所: [京都女子大学](http://www.kyoto-wu.ac.jp/)
   - [交通アクセス](http://www.kyoto-wu.ac.jp/access/index.html)
-- 会場: 調整中
+- 会場: C501
 - 収容人数: 60人
 - 費用: 
     - 実費（講師の交通費、配布物の印刷代等）の人数割をご負担ください。いつも500円くらいです。
@@ -24,13 +24,13 @@
 
 **発表内容** 
 
-* **ドメイン駆動設計とRuby** by [@ogom](https://twitter.com/ogomr) さん
+* [**ドメイン駆動設計とRuby**](https://speakerdeck.com/ogom/ddd-infinite) by [@ogom](https://twitter.com/ogomr) さん
 
 * **ある教育系のサービスを開発してきた裏側** by [ささたつ](https://twitter.com/sasata299) (Tatsuya Sasaki) さん
 
-* **Ruby で操る AWS** by [ささきたくろう](https://twitter.com/dkfj) さん
+* [**Ruby で操る AWS**](http://www.slideshare.net/takurosasaki/rubyaws-67ruby) by [ささきたくろう](https://twitter.com/dkfj) さん
 
-* **正規表現の \z の話** by [Kazuhiro NISHIYAMA](https://twitter.com/znz) さん
+* [**正規表現の \z の話**](http://slide.rabbit-shocker.org/authors/znz/rubykansai67-regexp/) by [Kazuhiro NISHIYAMA](https://twitter.com/znz) さん
 
 * [**Ruby初級者向けレッスン 53回** ───ArrayとHash](http://www.slideshare.net/higaki/learn-ruby53) by [ひがき](https://twitter.com/higaki) さん
 [解答例](https://github.com/higaki/learn_ruby_kansai_67)
