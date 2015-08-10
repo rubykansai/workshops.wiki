@@ -12,9 +12,9 @@
 
 ## 参加方法 ##
 
-[**発表者**](https://rubykansai.doorkeeper.jp/events/29759)
-[**勉強会**]()
-[**懇親会**]()
+- [**発表者**](https://rubykansai.doorkeeper.jp/events/29759)
+- [**勉強会**]()
+- [**懇親会**]()
 
 ## プログラム (発表順) ##
 
