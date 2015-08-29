@@ -18,7 +18,23 @@
 
 ## プログラム (発表順) ##
 
-募集中です。
+随時更新されます。
+
+### 極小Rubyボードの紹介(仮題) by [Minao Yamamoto](https://twitter.com/momoonga)
+Wakayama.rbで製作しているRubyボードの最近の動向を紹介したいと思います。Rubyボード用のマルチメディアシールドを製作したり、インターネット接続用のシールドも製作しました。  
+いろいろな使い方を皆さんで考えてもらえればと思います。
+
+### mrubyOS(仮称) on wakayama.rbボードで動くスマホラジコンカー(予定) by Kazuhiro Takahashi
+マルチスレッド環境が利用できる　mrubyOS(仮称）をwakayama.rbボードに移植しました。
+（と言っても、GR-SAKURA版のIOの出てるピンに合わせただけ）  
+それで動く、タミヤのラジコンカーのアプリケーションのデモをご紹介します。
+
+### ruby同人誌の世界2015夏 by [Takehiro Ikeda](https://twitter.com/cyross)
+以前やった同人誌紹介の最新版です。  
+今回はあの方のも…
+
+### Ruby 初級者向けレッスン ━━━ 例外 by [ひがき](https://twitter.com/higaki)
+エラーメッセージの読み方と例外処理。
 
 <!-- 
 **発表内容**  
