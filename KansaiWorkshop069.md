@@ -33,6 +33,10 @@ Wakayama.rbで製作しているRubyボードの最近の動向を紹介した�
 以前やった同人誌紹介の最新版です。  
 今回はあの方のも…
 
+### Action Cable – Integrated websockets for Rails
+Rails 5 で導入される Action Cable のサンプルを説明  
+https://github.com/rails/actioncable
+
 ### Ruby 初級者向けレッスン ━━━ 例外 by [ひがき](https://twitter.com/higaki)
 エラーメッセージの読み方と例外処理。
 
