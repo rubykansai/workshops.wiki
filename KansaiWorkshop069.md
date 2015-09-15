@@ -33,7 +33,7 @@ Wakayama.rbで製作しているRubyボードの最近の動向を紹介した�
 以前やった同人誌紹介の最新版です。  
 今回はあの方のも…
 
-### Action Cable – Integrated websockets for Rails
+### Action Cable – Integrated websockets for Rails by [ogom](https://twitter.com/ogomr)
 Rails 5 で導入される Action Cable のサンプルを説明  
 https://github.com/rails/actioncable
 
