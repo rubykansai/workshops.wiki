@@ -13,14 +13,14 @@
 ## 参加方法 ##
 
 - [**発表者**](https://rubykansai.doorkeeper.jp/events/29759)
-- [**勉強会**]()
-- [**懇親会**]()
+- [**勉強会**](https://rubykansai.doorkeeper.jp/events/30429)
+- [**懇親会**](https://rubykansai.doorkeeper.jp/events/30430)
 
 ## プログラム (発表順) ##
 
 随時更新されます。
 
-### 極小Rubyボードの紹介(仮題) by [Minao Yamamoto](https://twitter.com/momoonga)
+### [極小Rubyボードの紹介](http://www.slideshare.net/MinaoYamamoto/ruby-54315315) by [Minao Yamamoto](https://twitter.com/momoonga)
 Wakayama.rbで製作しているRubyボードの最近の動向を紹介したいと思います。Rubyボード用のマルチメディアシールドを製作したり、インターネット接続用のシールドも製作しました。  
 いろいろな使い方を皆さんで考えてもらえればと思います。
 
@@ -29,42 +29,18 @@ Wakayama.rbで製作しているRubyボードの最近の動向を紹介した�
 （と言っても、GR-SAKURA版のIOの出てるピンに合わせただけ）  
 それで動く、タミヤのラジコンカーのアプリケーションのデモをご紹介します。
 
+### [Ruby で DI](https://docs.google.com/presentation/d/1ahWvsm-QPXEQ0YZmRdHJzfMuRzYTQrHGcR0c9Ldb0x4/edit?pli=1#slide=id.p) by ミライセルフ 井上真大
+
 ### ruby同人誌の世界2015夏 by [Takehiro Ikeda](https://twitter.com/cyross)
 以前やった同人誌紹介の最新版です。  
 今回はあの方のも…
 
-### Action Cable – Integrated websockets for Rails by [ogom](https://twitter.com/ogomr)
+### [Action Cable – Integrated websockets for Rails](http://qiita.com/ogomr/items/99dd4bd86384ad5add12) by [ogom](https://twitter.com/ogomr)
 Rails 5 で導入される Action Cable のサンプルを説明  
 https://github.com/rails/actioncable
 
-### Ruby 初級者向けレッスン ━━━ 例外 by [ひがき](https://twitter.com/higaki)
+### [Ruby 初級者向けレッスン ━━━ 例外](http://www.slideshare.net/higaki/ruby-55) by [ひがき](https://twitter.com/higaki)
 エラーメッセージの読み方と例外処理。
-
-<!-- 
-**発表内容**  
-随時更新されます。
-- **[組込みの仕事場でRubyを使う](http://shizuto.hateblo.jp/entry/2013/06/25/001227) by しずとさん**
-- **TRICKコード解説 by cuzic さん**
-- **LT**
-  - **オーストラリアに行きましょうワーキングホリデーで by 林さん**
-  - **無問題 by むりょういさん**
-  - **[Regexp.new('2.0.0') ─ Ruby 2.0.0 での正規表現の新機能 ─](http://slide.rabbit-shocker.org/authors/znz/ruby200-regexp/) by 西山さん**
-- **RubyKaigi2013の雰囲気報告 by かわばたさん**
-- **[初級者向けレッスン ─Test::Unit─](http://www.slideshare.net/higaki/learn-ruby-46) by ひがき さん﻿**
--->
-<!--
-- **mrubyプログラミング  by kyara さん**
-    - [「第57回 Ruby/Rails勉強会@関西」で「mrubyでの整数の割り算」について発表してきた](http://d.hatena.ne.jp/murase_syuka/20130415/1365952324)
-
-- **earthquakegem の縦ツイプラグインの話とか by いまい さん**
-    - [発表に使ったプラグイン(改)](https://gist.github.com/no6v/5389943)
-
-- **地域Ruby会議に参加してきた話とか by むりょうい さん**
-    - [スライド](http://www.slideshare.net/muryoimpl1/ruby-18732133)
-
-- **初級者向けレッスン(例外) by ひがき さん﻿**
-    - [Ruby初級者向けレッスン 45回 ─例外─](http://d.hatena.ne.jp/mas-higa/20130413/1366381564)
--->
 
 ## 懇親会 ##
 
@@ -84,12 +60,12 @@ https://github.com/rails/actioncable
 -->
 
 ## 会場設備とノート PC の持ち込みについて ##
- - 電源コンセントが充分にありません。
-     - 可能な限りテーブルタップ、延長コードなど持参ください。
+ - 電源について
+     - 会場の延長コードが利用できます。
 
- - 会場の関係でネットワークが準備できません。
-     - モバイルルータをお持ちの方はご持参ください。
-     - また、他の参加者のために開放いただけると助かります。
+ - ネットワークについて。
+     - 会場の無線 LAN が利用できます。
+     - SSID/パスワードは当日スタッフにお尋ねください。
 
 ## 名札について ##
  - 初参加の方々もいらっしゃいますので、名札をお持ちの方は是非持参してください。
