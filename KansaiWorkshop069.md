@@ -24,7 +24,7 @@
 Wakayama.rbで製作しているRubyボードの最近の動向を紹介したいと思います。Rubyボード用のマルチメディアシールドを製作したり、インターネット接続用のシールドも製作しました。  
 いろいろな使い方を皆さんで考えてもらえればと思います。
 
-### mrubyOS(仮称) on wakayama.rbボードで動くスマホラジコンカー(予定) by Kazuhiro Takahashi
+### [mrubyOS(仮称) on wakayama.rbボードで動くスマホラジコンカー(予定)](https://github.com/alvstakahashi/GR-SAKURA-MRUBY-CAR) by [Kazuhiro Takahashi](https://github.com/alvstakahashi)
 マルチスレッド環境が利用できる　mrubyOS(仮称）をwakayama.rbボードに移植しました。
 （と言っても、GR-SAKURA版のIOの出てるピンに合わせただけ）  
 それで動く、タミヤのラジコンカーのアプリケーションのデモをご紹介します。
