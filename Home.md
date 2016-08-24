@@ -14,9 +14,9 @@ Ruby関西だけでなく、関西圏の各Rubyistコミュニティの情報も
 
 ## 勉強会・関西Ruby会議情報
 
-- [第68回 Ruby関西 勉強会](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop068) が 2015/8/8 に開催されました。
+- 第73回 Ruby関西 勉強会 が 2015/8/8 に開催されました。
 
-- [第69回 Ruby関西 勉強会](https://github.com/rubykansai/workshops/wiki/KansaiWorkshop069) が 2015/10/24 に予定されています。
+- [第74回 Ruby関西 勉強会](https://rubykansai.doorkeeper.jp/events/49364) が 2016/9/11 に予定されています。
 
 勉強会情報の詳細は[コチラ][0]のページへどうぞ
 
