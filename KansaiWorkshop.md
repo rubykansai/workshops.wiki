@@ -4,13 +4,13 @@
 {{video('rubykansai.ogg', 'Ruby勉強会＠関西の様子')}}
 動画のライセンス：[クリエイティブ・コモンズ 表示 - 継承 2.1 日本][2] 
 -->
-## USTREAM ##
 <!--
+## USTREAM ##
  - [KansaiWorkshopRequestPresenter][5] 
  - [KansaiWorkshopRequestParticipant][4] 
--->
  
 - [KansaiWorkshopUstream][3] 
+-->
 
 <!--
 ## 会議開催予告！！！ ##
@@ -21,6 +21,7 @@
     - CFP募集ページ [コチラ](http://rubykansai.doorkeeper.jp/events/4154)
 -->
 
+<!--
 ## 次回予告 ##
 
 ### 第61回Ruby/Rails勉強会@関西 ###
@@ -28,10 +29,15 @@
  - 大阪市立市民交流センター ひがしよどがわ 401集会室
 
 →詳細は[第61回Ruby/Rails勉強会@関西][75]で
+-->
 
 <!--
 3月末くらいを予定
 -->
+
+## 今後の予定 ##
+
+- [Ruby関西 \| Doorkeeper](https://rubykansai.doorkeeper.jp/)
 
 ## 過去のイベント ##
 
